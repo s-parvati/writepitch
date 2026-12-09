@@ -5,7 +5,7 @@ description: Run the blind, weighted review panel on a tailored resume (ATS, rec
 
 # Blind panel review and iterative refinement
 
-`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex: the installed plugin folder).
+`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex and Antigravity: the installed plugin folder).
 
 Read `WRITEPITCH_ROOT/skills/writepitch/SKILL.md`, `WRITEPITCH_ROOT/skills/writepitch/references/personas.md` and `WRITEPITCH_ROOT/skills/writepitch/references/rubrics.md` first.
 

@@ -5,7 +5,7 @@ description: Save a job posting verbatim into the WritePitch workspace, check it
 
 # Capture a job and define who will judge it
 
-`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex: the installed plugin folder).
+`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex and Antigravity: the installed plugin folder).
 
 Read `WRITEPITCH_ROOT/skills/writepitch/SKILL.md` and `WRITEPITCH_ROOT/skills/writepitch/references/personas.md` first.
 

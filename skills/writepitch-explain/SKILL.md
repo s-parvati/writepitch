@@ -5,7 +5,7 @@ description: Explain how WritePitch works to the user (facts, experiences, wordi
 
 # Explain WritePitch
 
-`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex: the installed plugin folder).
+`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex and Antigravity: the installed plugin folder).
 
 Give the short version unless the user asks for more. Plain words, no jargon. Then suggest one next step based on what exists in the workspace.
 

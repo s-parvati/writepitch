@@ -7,10 +7,12 @@
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-4f46e5">
   <img alt="Codex plugin" src="https://img.shields.io/badge/Codex-plugin-10a37f">
   <img alt="Gemini CLI extension (beta)" src="https://img.shields.io/badge/Gemini%20CLI-extension%20(beta)-1a73e8">
-  <img alt="Version 0.6.0" src="https://img.shields.io/badge/version-0.6.0-lightgrey">
+  <img alt="Antigravity plugin (beta)" src="https://img.shields.io/badge/Antigravity-plugin%20(beta)-1a73e8">
+  <img alt="Gemini app skill (lite)" src="https://img.shields.io/badge/Gemini%20app-skill%20(lite)-1a73e8">
+  <img alt="Version 0.7.0" src="https://img.shields.io/badge/version-0.7.0-lightgrey">
 </p>
 
-**WritePitch is a plugin for Claude Code, Codex and Gemini CLI that runs your job hunt on one rule: nothing goes on your resume unless you can back it up.**
+**WritePitch is a plugin for Claude Code, Codex, Gemini CLI and Google Antigravity, with a lite edition for the Gemini web and Mac apps, that runs your job hunt on one rule: nothing goes on your resume unless you can back it up.**
 
 It builds a record of what you have actually done, tailors a resume to each job from an outline you approve, and then hands the draft to a blind panel of reviewers played by the people who will really read it: the applicant tracking system, the recruiter, the hiring manager and the interviewers. It tells you where they agree, where they disagree, and what would change their minds. Around the resume, it runs the rest of the search: it scours job boards and company career pages for verified openings, finds the likely hiring manager, recruiters, search firms and people you already know at each company, ranks the warmest way in and drafts the notes, tracks every application (including which resume version you sent), gives you a daily plan with reminders, and prepares you for each interview from the same facts.
 
@@ -93,7 +95,7 @@ When you add a job, WritePitch places it on a career ladder and works out who wi
 
 ## Install
 
-WritePitch is one repo that installs as a Claude Code plugin, a Codex plugin or a Gemini CLI extension. The skills are shared; each tool reads its own manifest.
+WritePitch is one repo that installs as a Claude Code plugin, a Codex plugin, a Gemini CLI extension or a Google Antigravity plugin, and builds a lite skill for the Gemini web and Mac apps. The skills are shared; each tool reads its own manifest.
 
 **Claude Code**
 ```text
@@ -114,11 +116,21 @@ python3 ~/.codex/plugins/cache/writepitch/writepitch/*/scripts/install_codex_age
 gemini extensions install https://github.com/s-parvati/writepitch
 ```
 
+**Google Antigravity** (desktop app, IDE and CLI; beta)
+```bash
+agy plugin install https://github.com/s-parvati/writepitch
+```
+In the Antigravity app, plugins installed from the CLI show up under Customizations. If you already installed the Gemini CLI extension, `agy plugin import gemini` converts it.
+
+**Gemini web or Mac app** (lite edition, no terminal needed): download [`writepitch-gemini-app.zip`](dist/gemini-app/writepitch-gemini-app.zip), unzip it and upload the files as a new skill. Steps and limits are in [docs/GEMINI_APP.md](docs/GEMINI_APP.md).
+
 Output is Markdown by default. For DOCX or PDF, install `python-docx` (and LibreOffice for PDF) and ask for it.
 
 ## Quick start
 
 Start with onboarding. It asks what you are looking for (titles, level, industries, location, pay, deal-breakers), reads your current resume, extracts your facts, challenges them with you, and builds a neutral master resume. Then add a job, approve an outline, build, review, reach out, track and prepare.
+
+Antigravity uses the skill names as commands (`/writepitch-onboard`, `/writepitch-jd` and so on). In the Gemini app, type `/writepitch` and say what you want.
 
 | Step | Claude Code and Gemini CLI | Codex |
 |---|---|---|
@@ -146,6 +158,8 @@ You can also just say what you want ("here's a job I like", "review my resume fo
 |---|---|
 | Claude Code | `claude plugin validate` passes; skills, commands and reviewer agents load |
 | Codex | Marketplace adds and the plugin installs with `codex plugin`; reviewer agent files convert to valid Codex agent TOML |
+| Antigravity | Plugin layout, manifest fields, skill and agent frontmatter checked against Google's published plugin rules by the test suite. Not yet installed with `agy` end to end |
+| Gemini app | The skill pack builds from the same skills, stays under the size limit and is checked by tests. Not yet uploaded and run end to end |
 | Scripts | `python3 -m unittest discover -s tests` covers the network map and recruiter search scripts on the fictional example |
 | Gemini CLI | `gemini extensions validate` passes; the extension installs and lists all skills and the context file. Subagents are a Gemini preview feature and have not yet been run end to end |
 

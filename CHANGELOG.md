@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.0
+- Google Antigravity plugin (beta): `.antigravity-plugin/plugin.json` and `rules/AGENTS.md`; skills and reviewer agents load from the shared folders. Install with `agy plugin install https://github.com/s-parvati/writepitch`.
+- Gemini web and Mac app, lite edition: one skill built from the same sources by `scripts/build_gemini_app_pack.py` into `dist/gemini-app/` (folder and zip). Reviews run as sequential passes or as paste-into-new-chat blind prompts; the workspace lives in Google Drive or files the user keeps; scripts become manual checks. Guide in `docs/GEMINI_APP.md`.
+- Tests check the Antigravity layout against Google's published plugin rules and that the committed Gemini app pack is current.
+
 ## 0.6.0
 - Network map (`/writepitch:outreach map`): `scripts/network_map.py` matches your connections export against every target company, past employer and frequent employer, locally. Heat score per company, best contacts and why, partial-match review with `network/company_aliases.md`, and a weekly reconnect plan that feeds the daily plan. The scout reruns it when it adds companies.
 - Recruiter search test (`/writepitch:profile search`): writes the searches a recruiter would likely run and `scripts/recruiter_search.py` scores your pasted profile field by field (FOUND, WEAK, MISSED), suggesting only keywords your facts back and putting unheld target titles in open-to-work settings.

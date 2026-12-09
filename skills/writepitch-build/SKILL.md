@@ -5,7 +5,7 @@ description: Write the tailored resume from an approved outline as a versioned m
 
 # Write, verify, version
 
-`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex: the installed plugin folder).
+`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex and Antigravity: the installed plugin folder).
 
 Read `WRITEPITCH_ROOT/skills/writepitch/SKILL.md`, `WRITEPITCH_ROOT/skills/writepitch/references/resume_standard.md`, `rules/wording_rules.md` and `rules/style_rules.md` first.
 

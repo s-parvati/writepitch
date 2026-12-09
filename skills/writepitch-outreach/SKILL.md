@@ -5,7 +5,7 @@ description: Find the people around a job the user is pursuing (likely hiring ma
 
 # Find people and warm paths for a job
 
-`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex: the installed plugin folder).
+`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex and Antigravity: the installed plugin folder).
 
 Read `WRITEPITCH_ROOT/skills/writepitch/SKILL.md` first.
 

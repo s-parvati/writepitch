@@ -5,7 +5,7 @@ description: Produce the one-page outline for a tailored resume (JD requirements
 
 # Outline first, then wait
 
-`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex: the installed plugin folder).
+`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex and Antigravity: the installed plugin folder).
 
 Read `WRITEPITCH_ROOT/skills/writepitch/SKILL.md` first. Then read, fresh: `jobs/<job>/JD_VERBATIM.md`, `jobs/<job>/panel.md`, all of `facts/`, `rules/wording_rules.md`, `rules/style_rules.md`, `profile/search_profile.md` and `resumes/master.md`.
 

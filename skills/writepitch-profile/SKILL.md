@@ -5,7 +5,7 @@ description: Review and rewrite the user's public professional profile (for exam
 
 # Profile, keywords and cover notes
 
-`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex: the installed plugin folder).
+`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex and Antigravity: the installed plugin folder).
 
 Read `WRITEPITCH_ROOT/skills/writepitch/SKILL.md` first. Everything here follows the facts, the wording rules and the style rules, and goes through `scripts/style_scan.py` before the user sees it.
 

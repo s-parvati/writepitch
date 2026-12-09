@@ -10,3 +10,7 @@ Thanks for helping. A few rules keep WritePitch useful and safe:
 6. **Keep it tool-neutral.** Skills and agents must work in Claude Code, Codex and Gemini CLI: no tool-specific variables, and agent frontmatter limited to `name` and `description`.
 
 Open an issue first for larger changes, such as a new ladder or reviewer.
+
+## Gemini app pack
+
+After changing any skill, agent, reference or template, run `python3 scripts/build_gemini_app_pack.py` and commit `dist/gemini-app/`. The test suite fails if the pack is out of date.

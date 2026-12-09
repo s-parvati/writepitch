@@ -5,7 +5,7 @@ description: Core rules and file map for a facts-first job hunt. Use whenever th
 
 # WritePitch: core rules
 
-`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex: the installed plugin folder).
+`WRITEPITCH_ROOT` means the WritePitch folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex and Antigravity: the installed plugin folder).
 
 WritePitch runs a job search on one rule: **nothing goes on a resume, cover note, message or fit rating unless it traces to a fact the user confirmed.** The resume is an output. The user's fact files are the source of truth.
 
@@ -90,13 +90,14 @@ How the user calls a skill in each tool:
 | Claude Code | `/writepitch:jd` (commands) or `/writepitch:writepitch-jd` (skill) |
 | Gemini CLI | `/writepitch:jd` |
 | Codex | `$writepitch-jd`, or just describe the task |
+| Antigravity | `/writepitch-jd`, or just describe the task |
 
 Any skill may also be picked automatically when the user's request matches its description. When you suggest a next step, name it the way the user's tool expects.
 
 ## Reviewer agents in each tool
 
 The reviewer prompts live once, in `WRITEPITCH_ROOT/agents/`. Each file has a `name` and `description` and its body is the reviewer's instructions.
-- **Claude Code and Gemini CLI** load them as subagents from the plugin or extension.
+- **Claude Code, Gemini CLI and Antigravity** load them as subagents from the plugin or extension.
 - **Codex** does not load agents from plugins. Start each reviewer as a separate subagent and give it the body of its agent file as its instructions, plus its inputs. If the user ran `python3 WRITEPITCH_ROOT/scripts/install_codex_agents.py`, the same reviewers exist as Codex custom agents named the same way.
 - **No subagents available:** run each reviewer as a separate pass in which you read only that reviewer's inputs, and tell the user the panel was not fully blind.
 

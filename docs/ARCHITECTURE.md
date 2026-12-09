@@ -44,7 +44,7 @@ Scout (new verified roles) → Plan (what to do today) → the user acts (applie
 
 ## Repo layout
 
-One repo serves three tools. The skills and reviewer agents are shared; each tool reads its own manifest.
+One repo serves four tools and the Gemini app. The skills and reviewer agents are shared; each tool reads its own manifest.
 
 ```
 .claude-plugin/          Claude Code: plugin.json, marketplace.json
@@ -52,6 +52,10 @@ plugin.json              Codex: plugin manifest
 .agents/plugins/         Codex: marketplace.json
 gemini-extension.json    Gemini CLI: extension manifest
 GEMINI.md                Gemini CLI: always-loaded context
+.antigravity-plugin/     Antigravity: plugin.json (takes precedence over the Codex root plugin.json)
+rules/AGENTS.md          Antigravity: always-on rules
+gemini-app/SKILL.md      Gemini web and Mac app: the lite skill's main file
+dist/gemini-app/         Gemini app: the built skill pack and zip (scripts/build_gemini_app_pack.py)
 skills/                  writepitch (core rules + references) and writepitch-onboard, -facts, -jd, -outline, -build, -review, -scout, -outreach, -track, -plan, -interview, -profile, -explain
 agents/                  reviewer subagents (Claude Code and Gemini CLI load these directly; Codex gets them via the review skill or scripts/install_codex_agents.py)
 commands/                Claude Code slash commands (*.md); commands/writepitch/*.toml for Gemini CLI

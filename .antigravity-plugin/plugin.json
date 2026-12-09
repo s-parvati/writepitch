@@ -1,0 +1,16 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "writepitch",
+  "displayName": "WritePitch",
+  "version": "0.7.0",
+  "description": "A facts-first job hunt: build a verified fact base, tailor a resume per job through an approved outline, run a blind panel of weighted reviewers plus a fact audit, scout verified roles, find recruiters, hiring managers and warm paths, plan daily next steps with reminders, and prepare for interviews.",
+  "homepage": "https://github.com/s-parvati/writepitch",
+  "repository": "https://github.com/s-parvati/writepitch",
+  "license": "MIT",
+  "keywords": ["job-search", "resume", "ats", "career", "interview", "recruiting"],
+  "suggestedPrompts": [
+    "Help me get started with my job search",
+    "Here is a job I like. Who will judge my resume for it?",
+    "What should I do today in my job search?"
+  ]
+}
