@@ -5,10 +5,12 @@
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-blue.svg"></a>
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-4f46e5">
-  <img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-lightgrey">
+  <img alt="Codex plugin" src="https://img.shields.io/badge/Codex-plugin-10a37f">
+  <img alt="Gemini CLI extension (beta)" src="https://img.shields.io/badge/Gemini%20CLI-extension%20(beta)-1a73e8">
+  <img alt="Version 0.2.0" src="https://img.shields.io/badge/version-0.2.0-lightgrey">
 </p>
 
-**NextRole is a Claude Code plugin that runs your job hunt on one rule: nothing goes on your resume unless you can back it up.**
+**NextRole is a plugin for Claude Code, Codex and Gemini CLI that runs your job hunt on one rule: nothing goes on your resume unless you can back it up.**
 
 It builds a record of what you have actually done, tailors a resume to each job from an outline you approve, and then hands the draft to a blind panel of reviewers played by the people who will really read it: the applicant tracking system, the recruiter, the hiring manager and the interviewers. It tells you where they agree, where they disagree, and what would change their minds. It also scouts verified openings and tracks every application, including which resume version you sent.
 
@@ -67,39 +69,56 @@ When you add a job, NextRole places it on a career ladder and works out who will
 
 ---
 
-## Quick start
+## Install
 
+NextRole is one repo that installs as a Claude Code plugin, a Codex plugin or a Gemini CLI extension. The skills are shared; each tool reads its own manifest.
+
+**Claude Code**
 ```text
 /plugin marketplace add s-parvati/nextrole
 /plugin install nextrole@nextrole
-/nextrole:onboard
 ```
 
-Onboarding asks what you are looking for (titles, level, industries, location, pay, deal-breakers), reads your current resume, extracts your facts, challenges them with you, and builds a neutral master resume. Then:
+**Codex**
+```bash
+codex plugin marketplace add s-parvati/nextrole
+codex plugin add nextrole@nextrole
+# optional: install the reviewers as Codex custom agents
+python3 ~/.codex/plugins/cache/nextrole/nextrole/*/scripts/install_codex_agents.py
+```
 
-```text
-/nextrole:jd https://jobs.example.com/staff-backend-engineer   # save the posting, see your fit and your review panel
-/nextrole:outline acme-staff-backend-engineer                  # approve how you'll pitch
-/nextrole:build acme-staff-backend-engineer                    # write it, self-check it
-/nextrole:review acme-staff-backend-engineer                   # blind panel, reconcile, iterate
-/nextrole:track                                                # what's due, what's open
+**Gemini CLI** (beta: subagents are a preview feature in Gemini CLI)
+```bash
+gemini extensions install https://github.com/s-parvati/nextrole
 ```
 
 Output is Markdown by default. For DOCX or PDF, install `python-docx` (and LibreOffice for PDF) and ask for it.
 
-## Commands
+## Quick start
 
-| Command | What it does |
+Start with onboarding. It asks what you are looking for (titles, level, industries, location, pay, deal-breakers), reads your current resume, extracts your facts, challenges them with you, and builds a neutral master resume. Then add a job, approve an outline, build, review and track.
+
+| Step | Claude Code and Gemini CLI | Codex |
+|---|---|---|
+| Set up your workspace, profile and facts | `/nextrole:onboard` | `$nextrole-onboard` |
+| Add, fix and challenge facts and stories | `/nextrole:facts` | `$nextrole-facts` |
+| Save a posting, see your fit and your review panel | `/nextrole:jd <url or text>` | `$nextrole-jd <url>` |
+| Approve how you'll pitch | `/nextrole:outline <job>` | `$nextrole-outline` |
+| Write a new resume version and self-check it | `/nextrole:build <job>` | `$nextrole-build` |
+| Blind weighted panel plus fact audit, iterated | `/nextrole:review <job>` | `$nextrole-review` |
+| Find roles verified on company careers pages | `/nextrole:scout` | `$nextrole-scout` |
+| Follow-ups due, status changes, closing roles | `/nextrole:track` | `$nextrole-track` |
+| The tour | `/nextrole:explain` | `$nextrole-explain` |
+
+You can also just say what you want ("here's a job I like", "review my resume for this role"); the right skill is picked from its description.
+
+### What was tested
+
+| Tool | Checked |
 |---|---|
-| `/nextrole:onboard` | Private workspace, target profile, resume intake, fact extraction and challenge, master resume |
-| `/nextrole:facts` | Add, fix and challenge facts and stories |
-| `/nextrole:jd <url or text>` | Saves the full posting, gives an honest fit read, derives the review panel |
-| `/nextrole:outline <job>` | One-page pitch plan. Waits for your approval |
-| `/nextrole:build <job>` | Writes a new resume version and self-checks it; optional DOCX or PDF |
-| `/nextrole:review <job>` | Blind weighted panel plus fact audit, reconciled, iterated |
-| `/nextrole:scout` | Finds roles verified on company careers pages, on demand or daily, by web search or through the Claude in Chrome extension on job sites you use |
-| `/nextrole:track` | Follow-ups due, status changes, closing roles |
-| `/nextrole:explain` | The tour |
+| Claude Code | `claude plugin validate` passes; skills, commands and reviewer agents load |
+| Codex | Marketplace adds and the plugin installs with `codex plugin`; reviewer agent files convert to valid Codex agent TOML |
+| Gemini CLI | `gemini extensions validate` passes; the extension installs and lists all skills and the context file. Subagents are a Gemini preview feature and have not yet been run end to end |
 
 ## See it before you use it
 

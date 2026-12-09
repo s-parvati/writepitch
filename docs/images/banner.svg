@@ -9,7 +9,7 @@
   <rect x="0" y="0" width="1200" height="320" rx="20" fill="url(#bg)"/>
   <text x="64" y="112" font-size="64" font-weight="700" fill="#ffffff" letter-spacing="-1">NextRole</text>
   <text x="64" y="156" font-size="24" fill="#c7d2fe">Facts-first resumes, judged by the people who will read them.</text>
-  <text x="64" y="190" font-size="17" fill="#a5b4fc">A Claude Code plugin for the whole job hunt: facts, tailored resumes, blind review panels, scouting and tracking.</text>
+  <text x="64" y="190" font-size="17" fill="#a5b4fc">For Claude Code, Codex and Gemini CLI: facts, tailored resumes, blind review panels, scouting and tracking.</text>
   <g font-size="16" font-weight="600" text-anchor="middle">
     <rect x="64" y="228" width="200" height="52" rx="26" fill="#ffffff" fill-opacity="0.08" stroke="#a5b4fc"/>
     <text x="164" y="260" fill="#ffffff">Your confirmed facts</text>

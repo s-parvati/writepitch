@@ -35,12 +35,21 @@ A reviewer that watched the resume being built grades the intent, not the page. 
 
 ## Repo layout
 
+One repo serves three tools. The skills and reviewer agents are shared; each tool reads its own manifest.
+
 ```
-.claude-plugin/   plugin.json, marketplace.json
-skills/           nextrole (core rules + references), onboard, facts, jd, outline, build, review, scout, track, explain
-agents/           ats, recruiter, hiring-manager, panel-interviewer, executive, level-calibration reviewers; fact-auditor
-templates/        workspace files copied on onboarding; _job/ holds per-job templates
-scripts/          style_scan.py, render_resume.py
-examples/         a fictional workspace
-docs/             this file, PRIVACY.md, CUSTOMIZING.md
+.claude-plugin/          Claude Code: plugin.json, marketplace.json
+plugin.json              Codex: plugin manifest
+.agents/plugins/         Codex: marketplace.json
+gemini-extension.json    Gemini CLI: extension manifest
+GEMINI.md                Gemini CLI: always-loaded context
+skills/                  nextrole (core rules + references) and nextrole-onboard, -facts, -jd, -outline, -build, -review, -scout, -track, -explain
+agents/                  reviewer subagents (Claude Code and Gemini CLI load these directly; Codex gets them via the review skill or scripts/install_codex_agents.py)
+commands/                Claude Code slash commands (*.md); commands/nextrole/*.toml for Gemini CLI
+templates/               workspace files copied on onboarding; _job/ holds per-job templates
+scripts/                 style_scan.py, render_resume.py, install_codex_agents.py
+examples/                a fictional workspace
+docs/                    this file, PRIVACY.md, CUSTOMIZING.md, images/
 ```
+
+Skills refer to bundled files as `NEXTROLE_ROOT/...`, defined at the top of each skill as the folder two levels above it, so the same text works in every tool.

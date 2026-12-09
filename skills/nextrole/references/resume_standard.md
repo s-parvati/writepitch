@@ -36,6 +36,6 @@ The resume must pass three readers in order: a parser, a recruiter skimming for 
 2. Wording rules: no violation of `rules/wording_rules.md`.
 3. Parse: extract the text (for PDF, `pdftotext -layout`; for markdown, read it raw) and check reading order and that name, contact, titles, employers, dates, education and skills come out cleanly.
 4. Keywords: required and preferred JD terms covered where true; list what is missing and why.
-5. Style: run `python3 ${CLAUDE_PLUGIN_ROOT}/scripts/style_scan.py <file> --rules <workspace>/rules/style_rules.md` and fix every hit, then do a "what still sounds like AI?" pass and a read-aloud pass.
+5. Style: run `python3 NEXTROLE_ROOT/scripts/style_scan.py <file> --rules <workspace>/rules/style_rules.md` and fix every hit, then do a "what still sounds like AI?" pass and a read-aloud pass.
 6. No placeholders or "(to verify)".
 7. Remind the user that a real ATS check on the target company's system is theirs to run; simulated parsing cannot confirm a specific vendor.

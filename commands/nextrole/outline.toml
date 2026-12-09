@@ -1,0 +1,4 @@
+description = "Outline a tailored resume for a job and wait for approval"
+prompt = """
+Use the nextrole-outline skill from the NextRole extension. Arguments: {{args}}
+"""

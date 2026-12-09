@@ -1,0 +1,4 @@
+description = "Set up NextRole: workspace, target profile, resume intake and fact base"
+prompt = """
+Use the nextrole-onboard skill from the NextRole extension. Arguments: {{args}}
+"""

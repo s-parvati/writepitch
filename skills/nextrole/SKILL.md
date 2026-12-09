@@ -5,6 +5,8 @@ description: Core rules and file map for a facts-first job hunt. Use whenever th
 
 # NextRole: core rules
 
+`NEXTROLE_ROOT` means the NextRole folder: two levels above this file (Claude Code: `${CLAUDE_PLUGIN_ROOT}`; Gemini CLI: the extension folder; Codex: the installed plugin folder).
+
 NextRole runs a job search on one rule: **nothing goes on a resume, cover note, message or fit rating unless it traces to a fact the user confirmed.** The resume is an output. The user's fact files are the source of truth.
 
 Read this file before any other NextRole skill does real work.
@@ -25,7 +27,7 @@ Around them: `profile/search_profile.md` (targets and preferences), `tracker/` (
 All personal files live in the user's workspace, never inside the plugin folder. Find it in this order:
 1. A path the user names.
 2. `./job-hunt-workspace/` in the current directory.
-3. If neither exists, run the `onboard` skill, which creates it from `${CLAUDE_PLUGIN_ROOT}/templates/`.
+3. If neither exists, run the `nextrole-onboard` skill, which creates it from `NEXTROLE_ROOT/templates/`.
 
 Read `config.md` in the workspace for the user's settings (reviewer weights, target score, round limits, whether to delete closed JDs).
 
@@ -59,18 +61,35 @@ job-hunt-workspace/
 
 | The user wants to | Skill |
 |---|---|
-| Start, or set up their profile | `onboard` |
-| Add, fix or challenge facts and stories | `facts` |
-| Save a job posting and see who will judge them | `jd` |
-| See how they would pitch for a job | `outline` |
-| Get the tailored resume written | `build` |
-| Have the resume reviewed, or say they intend to apply | `review` |
-| Find new roles | `scout` |
-| See or change application status, follow-ups | `track` |
-| Understand how NextRole works | `explain` |
+| Start, or set up their profile | `nextrole-onboard` |
+| Add, fix or challenge facts and stories | `nextrole-facts` |
+| Save a job posting and see who will judge them | `nextrole-jd` |
+| See how they would pitch for a job | `nextrole-outline` |
+| Get the tailored resume written | `nextrole-build` |
+| Have the resume reviewed, or say they intend to apply | `nextrole-review` |
+| Find new roles | `nextrole-scout` |
+| See or change application status, follow-ups | `nextrole-track` |
+| Understand how NextRole works | `nextrole-explain` |
+
+How the user calls a skill in each tool:
+
+| Tool | Example |
+|---|---|
+| Claude Code | `/nextrole:jd` (commands) or `/nextrole:nextrole-jd` (skill) |
+| Gemini CLI | `/nextrole:jd` |
+| Codex | `$nextrole-jd`, or just describe the task |
+
+Any skill may also be picked automatically when the user's request matches its description. When you suggest a next step, name it the way the user's tool expects.
+
+## Reviewer agents in each tool
+
+The reviewer prompts live once, in `NEXTROLE_ROOT/agents/`. Each file has a `name` and `description` and its body is the reviewer's instructions.
+- **Claude Code and Gemini CLI** load them as subagents from the plugin or extension.
+- **Codex** does not load agents from plugins. Start each reviewer as a separate subagent and give it the body of its agent file as its instructions, plus its inputs. If the user ran `python3 NEXTROLE_ROOT/scripts/install_codex_agents.py`, the same reviewers exist as Codex custom agents named the same way.
+- **No subagents available:** run each reviewer as a separate pass in which you read only that reviewer's inputs, and tell the user the panel was not fully blind.
 
 References used across skills:
-- `${CLAUDE_PLUGIN_ROOT}/skills/nextrole/references/personas.md` (how reviewer personas are derived)
-- `${CLAUDE_PLUGIN_ROOT}/skills/nextrole/references/rubrics.md` (scores, weights, tags, stop rules)
-- `${CLAUDE_PLUGIN_ROOT}/skills/nextrole/references/resume_standard.md` (structure and ATS rules)
-- `${CLAUDE_PLUGIN_ROOT}/skills/nextrole/references/challenge_questions.md` (how to push back on facts)
+- `NEXTROLE_ROOT/skills/nextrole/references/personas.md` (how reviewer personas are derived)
+- `NEXTROLE_ROOT/skills/nextrole/references/rubrics.md` (scores, weights, tags, stop rules)
+- `NEXTROLE_ROOT/skills/nextrole/references/resume_standard.md` (structure and ATS rules)
+- `NEXTROLE_ROOT/skills/nextrole/references/challenge_questions.md` (how to push back on facts)

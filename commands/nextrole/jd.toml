@@ -1,0 +1,4 @@
+description = "Save a job posting verbatim, get a fit read and see your review panel"
+prompt = """
+Use the nextrole-jd skill from the NextRole extension. Arguments: {{args}}
+"""
