@@ -37,7 +37,7 @@ Ask in small groups of two to five questions, never one long form. Use a multipl
 
 Ask for a base resume (PDF, DOCX or pasted text) and anything else: LinkedIn text, performance reviews, project notes, portfolio links. Messy is fine. To read a PDF use `pdftotext -layout`; for DOCX use `pandoc -t plain`.
 
-Optional, and helpful for outreach: ask for an export of their professional connections (for example, LinkedIn: Settings, Data privacy, Get a copy of your data, Connections). Save it as `network/connections.csv`. Explain that it stays in their workspace and is used only to find warm paths into companies they target. Also ask for former managers and colleagues they would happily contact.
+Optional, and helpful for outreach: ask for an export of their professional connections (for example, LinkedIn: Settings, Data privacy, Get a copy of your data, Connections). Save it as `network/connections.csv`. Explain that it stays in their workspace and is used only to find warm paths into companies they target. Also ask for former managers and colleagues they would happily contact. Once the target companies exist (scout setup), build the network map (`writepitch-outreach map`).
 
 ## 5. Extract facts → `facts/experience_facts.md`
 

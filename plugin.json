@@ -1,6 +1,6 @@
 {
   "name": "writepitch",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "A facts-first job hunt: build a verified fact base, tailor a resume per job through an approved outline, run a blind panel of weighted reviewers plus a fact audit, scout verified roles, find recruiters, hiring managers and warm paths, plan daily next steps with reminders, and prepare for interviews.",
   "extensions": {
     "com.openai": {

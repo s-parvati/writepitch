@@ -11,3 +11,5 @@ What to look at:
 - `jobs/acme-pay-staff-backend-engineer/reviews/v1/summary.md`: a reconciled review round.
 - `network/contacts.md`: people found for the Acme Pay role, ranked by path, with a drafted referral ask.
 - `plan/today_2026-01-22.md`: what a daily plan looks like.
+- `network/connections.csv` and `network/map.md`: an invented connections export and the network map built from it.
+- `profile/public_profile.md`, `profile/recruiter_searches.md` and `profile/recruiter_search_report.md`: the recruiter search test.

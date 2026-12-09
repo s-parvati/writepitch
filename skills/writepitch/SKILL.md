@@ -44,9 +44,11 @@ job-hunt-workspace/
   tracker/application_tracker.md  tracker/closed_ledger.md
   scout/scout_seen.md        scout/target_companies.md
   network/contacts.md        network/connections.csv (optional, your export)
+  network/map.md             network/company_aliases.md
   interview/story_bank.md    interview/cue_cards.md  interview/rehearsal_script.md
   plan/learning_plan.md      state/session_state.md
   profile/keyword_bank.md    profile/profile_recommendations.md
+  profile/public_profile.md  profile/recruiter_searches.md  profile/recruiter_search_report.md
 ```
 
 Start every session by reading `state/session_state.md`, and rewrite it at milestones (see `writepitch-plan`).
@@ -74,11 +76,11 @@ Start every session by reading `state/session_state.md`, and rewrite it at miles
 | Get the tailored resume written | `writepitch-build` |
 | Have the resume reviewed, or say they intend to apply | `writepitch-review` |
 | Find new roles | `writepitch-scout` |
-| Find the hiring manager, recruiters, search firms or their own connections; draft a note | `writepitch-outreach` |
+| Find the hiring manager, recruiters, search firms or their own connections; map their network across target companies; draft a note | `writepitch-outreach` |
 | See or change application status | `writepitch-track` |
 | Know what to do today, reminders, follow-ups due, a weekly review, a learning plan | `writepitch-plan` |
 | Prepare for a screen or interview, practise stories | `writepitch-interview` |
-| Improve their LinkedIn or public profile, keywords, a cover note | `writepitch-profile` |
+| Improve their LinkedIn or public profile, test whether recruiters would find it, keywords, a cover note | `writepitch-profile` |
 | Understand how WritePitch works | `writepitch-explain` |
 
 How the user calls a skill in each tool:

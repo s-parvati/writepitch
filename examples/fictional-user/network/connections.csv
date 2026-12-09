@@ -1,0 +1,16 @@
+Notes:
+"When exporting your connection data, you may notice that some of the email addresses are missing."
+
+First Name,Last Name,URL,Email Address,Company,Position,Connected On
+Alex,Moreno,https://example.com/in/alex-moreno,,Acme Pay,Senior Engineer Payments,14 Mar 2022
+Dana,Whitfield,https://example.com/in/dana-whitfield,,"Acme Pay, Inc.",Director of Payments Engineering,02 Jun 2019
+Lee,Okafor,https://example.com/in/lee-okafor,,Acme Pay Europe,Technical Recruiter,10 Jan 2024
+Sam,Ito,https://example.com/in/sam-ito,,Contoso Cloud,Staff Software Engineer,22 Aug 2020
+Riley,Chen,https://example.com/in/riley-chen,,Contoso Cloud,Engineering Manager Platform,05 Feb 2021
+Morgan,Diaz,https://example.com/in/morgan-diaz,,Example Freight Co.,VP Engineering,11 Nov 2021
+Jamie,Fox,https://example.com/in/jamie-fox,,Example Freight Co,Software Engineer,03 Mar 2022
+Taylor,Brooks,https://example.com/in/taylor-brooks,,Sample Health Labs,Product Manager,09 Sep 2018
+Quinn,Ng,https://example.com/in/quinn-ng,,Fabrikam Bank,Senior Software Engineer,01 May 2023
+Avery,Patel,https://example.com/in/avery-patel,,Fabrikam Bank,Talent Partner,15 Jul 2023
+Jordan,Kim,https://example.com/in/jordan-kim,,Fabrikam Bank,Data Engineer,20 Oct 2022
+Casey,Lund,https://example.com/in/casey-lund,,Tailspin Ledger,Head of Engineering,12 Dec 2020

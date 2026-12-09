@@ -1,4 +1,4 @@
-description = "Find the hiring manager, recruiters, search firms and your connections for a role, rank warm paths and draft notes you send"
+description = "Find the hiring manager, recruiters, search firms and your connections, map your network across target companies, and draft notes you send"
 prompt = """
 Use the writepitch-outreach skill from the WritePitch extension. Arguments: {{args}}
 """

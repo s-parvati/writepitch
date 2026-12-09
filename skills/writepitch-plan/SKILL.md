@@ -22,7 +22,7 @@ Read `WRITEPITCH_ROOT/skills/writepitch/SKILL.md` first.
 
 ## The daily plan
 
-Write it as one short list, at most ten items, in this order, each with the reason and the skill that does it:
+Write it as one short list, at most twelve items, in this order, each with the reason and the skill that does it:
 
 1. **Due or overdue today.** Follow-ups from the tracker's "Next actions" list and `network/contacts.md`; interviews in the next 72 hours (offer `writepitch-interview prep`); offers or deadlines.
 2. **Ready to send.** Resumes that passed the review gates but are not marked APPLIED; drafted notes not marked SENT. Remind the user that they send; ask them to tell you when they have.
@@ -34,8 +34,9 @@ Write it as one short list, at most ten items, in this order, each with the reas
    - APPLIED more than 7 days, no contact → `writepitch-outreach` (hiring manager), then a follow-up.
    - Posting older than 45 days or no longer live → suggest WATCH or close.
 5. **Facts that would move scores.** MISSING_EVIDENCE findings from recent reviews and RECONCILE items, each as one direct question, with the role it would help.
-6. **Pipeline health.** If fewer than three active applications or no new outreach this week, say so and suggest a scout run or a search-firm round (`writepitch-outreach firms`).
-7. **One growth step** from the learning plan, if one exists.
+6. **Reconnect this week.** Up to five people from the network map's weekly plan whose send date has come, with their drafted notes. If `network/map.md` is missing or older than the target list, suggest `writepitch-outreach map`.
+7. **Pipeline health.** If fewer than three active applications or no new outreach this week, say so and suggest a scout run or a search-firm round (`writepitch-outreach firms`).
+8. **One growth step** from the learning plan, if one exists.
 
 End with one line: what you recommend doing first.
 

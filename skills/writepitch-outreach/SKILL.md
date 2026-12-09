@@ -52,7 +52,17 @@ If the job has no folder yet, ask for the posting and run `writepitch-jd` first.
 
 - **job <job> (default):** the steps above, for one posting.
 - **firms:** a search-firm and recruiter round not tied to a posting, useful for senior roles where many searches are retained. Find firms with a practice that matches the user's function, level, industry and location from the firms' own public pages (practice area, partner bios, location). Pick one named person per firm. Draft one short email per person (who the user is in two lines, two or three confirmed facts, the roles and locations they want, an attached resume version), each sent separately, never as a group. Record them in `network/contacts.md` with path type SEARCH FIRM and a follow-up date 10 days out. If the user supplies a contact list they licensed or exported themselves, label those details `USER LIST` and do not re-verify them through other tools.
+- **map:** the network map across every target company, built before any role opens (see "Network map" below).
 - **network:** people to reconnect with who are not tied to a posting: former managers, former colleagues now at target companies, and people at companies on `scout/target_companies.md`. Suggest a short catch-up note with no ask in the first line.
+
+## Network map (`map`)
+
+1. Check that `network/connections.csv` exists and is less than about three months old; if not, ask for a fresh export (see "Your connections"). Make sure `scout/target_companies.md` lists the companies the user wants.
+2. Run `python3 WRITEPITCH_ROOT/scripts/network_map.py <workspace> --function <the user's function>` (engineering, product, data or design). It runs locally, makes no network calls and writes `network/map.md`: a heat score per target company, the best people to reconnect with and why, people at past employers, companies where the user knows several people but which are not on the target list, and partial name matches to confirm.
+3. Read the map with the user. Confirm or reject the partial matches by adding lines to `network/company_aliases.md`, then rerun. Offer to add the "not on your target list" companies to `scout/target_companies.md` if they fit the profile.
+4. **Weekly reconnect plan.** Pick about five people a week, best first: leaders in the user's function at the warmest companies, then recruiters, then engineers and managers, then former colleagues who can introduce. For each, draft a low-ask catch-up note: a real reason to get in touch (shared history, something they published), one line on what the user is doing now, and no job request in the first message. Long-dormant connections (two or more years) get a warmer, more personal opening. Record them in `network/contacts.md` with path type CONNECTION and status DRAFTED, with a target send date. The daily plan picks them up.
+5. **Second degree.** The export lists only first-degree connections. For cold companies, ask the user who might know someone there, or, in browser mode, read the user's own people search for that company filtered to second-degree connections, one page at a time, and note the shared connection who could introduce.
+6. Rerun the map when the export, the target list or the aliases change, and after each scout run that adds companies.
 
 ## Status changes
 

@@ -33,10 +33,10 @@ A reviewer that watched the resume being built grades the intent, not the page. 
 - **Scout** reads the profile, tracker and seen log, searches company careers pages and ATS boards (or the user's own job sites in browser mode), reports only roles verified on the company's own site, and adds strong ones to the tracker as TARGET.
 - **Resume index** logs every version, what changed from the master (each change tagged FACT or SAID), its scores and whether it was sent. Reviewer prompts are frozen within a job so scores compare across rounds.
 - **Scout** also searches job boards (LinkedIn, Indeed, Wellfound, Built In, niche and executive boards) and, for roles rated 7 or more, notes the warmest visible path.
-- **Outreach** (`network/contacts.md`) finds the likely hiring manager (title from the panel), named recruiters, search firms and peers through public business sources, matches the company against the user's own connections export (`network/connections.csv`) and past employers, ranks warm paths, and drafts notes the user sends. Contact details are labelled PUBLISHED, PATTERN GUESS, USER LIST or NONE FOUND. A `firms` mode runs a search-firm round; a `network` mode lists people to reconnect with.
+- **Outreach** (`network/contacts.md`) finds the likely hiring manager (title from the panel), named recruiters, search firms and peers through public business sources, matches the company against the user's own connections export (`network/connections.csv`) and past employers, ranks warm paths, and drafts notes the user sends. Contact details are labelled PUBLISHED, PATTERN GUESS, USER LIST or NONE FOUND. A `firms` mode runs a search-firm round; a `network` mode lists people to reconnect with. A `map` mode runs `scripts/network_map.py` locally to match the connections export against every target company, past employer and other frequent employer, writing a heat score per company, best contacts and a weekly reconnect plan to `network/map.md`. `network/company_aliases.md` handles renames and wrong matches.
 - **Plan** reads every file and gives one short list: due today, ready to send, unconfirmed, the best next move per role, facts that would raise scores, pipeline health, and a step from the learning plan. It sets follow-up dates and can run every morning, alone or after the scout. `state/session_state.md` holds working notes so any session resumes cleanly.
 - **Interview** turns facts and stories into a story bank (pitch, question map, stats ledger), cue cards, a rehearsal script, per-round prep for a company, mock practice that marks each answer, and a debrief that feeds the tracker and contacts.
-- **Profile** checks a LinkedIn or other public profile against the facts, keeps a keyword bank of backed and unbacked terms, and drafts cover notes.
+- **Profile** checks a LinkedIn or other public profile against the facts, keeps a keyword bank of backed and unbacked terms, and drafts cover notes. Its `search` mode writes likely recruiter searches to `profile/recruiter_searches.md` and runs `scripts/recruiter_search.py`, which scores the pasted profile field by field (headline, current title, open-to-work and skills count most) and suggests only backed fixes.
 
 ## The daily loop
 
@@ -56,7 +56,8 @@ skills/                  writepitch (core rules + references) and writepitch-onb
 agents/                  reviewer subagents (Claude Code and Gemini CLI load these directly; Codex gets them via the review skill or scripts/install_codex_agents.py)
 commands/                Claude Code slash commands (*.md); commands/writepitch/*.toml for Gemini CLI
 templates/               workspace files copied on onboarding; _job/ holds per-job templates
-scripts/                 style_scan.py, render_resume.py, install_codex_agents.py
+scripts/                 style_scan.py, render_resume.py, install_codex_agents.py, network_map.py, recruiter_search.py
+tests/                   unit tests for the scripts, run against the fictional example
 examples/                a fictional workspace
 docs/                    this file, PRIVACY.md, CUSTOMIZING.md, images/
 ```

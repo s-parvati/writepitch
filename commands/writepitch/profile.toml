@@ -1,4 +1,4 @@
-description = "Review your LinkedIn or public profile against your facts, keep a keyword bank, or draft a cover note"
+description = "Review your LinkedIn or public profile, test if recruiter searches find you, keep a keyword bank, or draft a cover note"
 prompt = """
 Use the writepitch-profile skill from the WritePitch extension. Arguments: {{args}}
 """

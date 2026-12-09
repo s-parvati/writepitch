@@ -7,7 +7,7 @@
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-4f46e5">
   <img alt="Codex plugin" src="https://img.shields.io/badge/Codex-plugin-10a37f">
   <img alt="Gemini CLI extension (beta)" src="https://img.shields.io/badge/Gemini%20CLI-extension%20(beta)-1a73e8">
-  <img alt="Version 0.5.0" src="https://img.shields.io/badge/version-0.5.0-lightgrey">
+  <img alt="Version 0.6.0" src="https://img.shields.io/badge/version-0.6.0-lightgrey">
 </p>
 
 **WritePitch is a plugin for Claude Code, Codex and Gemini CLI that runs your job hunt on one rule: nothing goes on your resume unless you can back it up.**
@@ -81,8 +81,10 @@ When you add a job, WritePitch places it on a career ladder and works out who wi
 
 - **Scout.** On demand or every morning, it searches job boards (LinkedIn, Indeed, Wellfound, Built In, niche and executive boards) and the career pages of companies you pick, through web search or your own signed-in browser. A role counts only when it is live on the company's own careers page or ATS. Each one gets an honest fit score and its main gap.
 - **Outreach.** For a role worth chasing, it looks for the likely hiring manager (the panel says which title), the named recruiter, relevant search firms and peers, then matches the company against your own connections export and past employers. It ranks the warm paths, drafts a short note for the best two or three and a referral blurb a friend can forward, and sets follow-up dates. There is also a search-firm round for senior roles and a reconnect list for people not tied to a posting.
+- **Network map.** Before any role opens, a local script matches your connections export against every company on your target list, your past employers and the companies you know people at. You get a heat score per company, the best person to reconnect with and why, and about five drafted catch-up notes a week in your daily plan. The export never leaves your machine.
 - **Daily plan and reminders.** One short list: what is due today, what is ready to send, what you still need to confirm, the best next move on each open role, the facts that would raise your scores, and a learning plan for gaps you can close. Schedule it every morning, alone or after the scout.
 - **Interview prep.** Your stories become a story bank with a 60-second pitch, a question map and a stats ledger, plus cue cards and a read-aloud script. Before each round you get prep for that company: how to play it, likely questions, questions to ask, what not to say. Mock practice marks every answer (unsupported claim, too long, vague ownership, good).
+- **Recruiter search test.** WritePitch writes the searches a recruiter would run for your target roles, and a local script checks whether your profile comes up: FOUND, WEAK (the term is only buried in your About) or MISSED. Fixes use only keywords your facts back; target titles you have not held go in your open-to-work settings, not your headline.
 - **Profile.** Your LinkedIn or other public profile is checked against your facts, with a rewrite and a list of titles and dates to reconcile. A keyword bank marks which terms your facts back. Cover notes on request.
 
 **Hard limits.** WritePitch never applies, sends, connects or creates accounts for you, and nothing is marked applied or sent until you say so. People are found only through public business sources and the connections export you choose to give it: no data brokers, people-search sites or personal contact details.
@@ -128,10 +130,12 @@ Start with onboarding. It asks what you are looking for (titles, level, industri
 | Blind weighted panel plus fact audit, iterated | `/writepitch:review <job>` | `$writepitch-review` |
 | Find roles on job boards, verified on company careers pages | `/writepitch:scout` | `$writepitch-scout` |
 | Find the hiring manager, recruiters, search firms and your connections; draft notes | `/writepitch:outreach <job>` | `$writepitch-outreach` |
+| Map your connections across all your target companies | `/writepitch:outreach map` | `$writepitch-outreach map` |
 | Status changes and closing roles | `/writepitch:track` | `$writepitch-track` |
 | Today's plan: reminders, follow-ups, next steps | `/writepitch:plan` | `$writepitch-plan` |
 | Story bank, prep for a round, mock practice | `/writepitch:interview` | `$writepitch-interview` |
 | LinkedIn or profile review, keyword bank, cover note | `/writepitch:profile` | `$writepitch-profile` |
+| Would a recruiter's search find you? | `/writepitch:profile search` | `$writepitch-profile search` |
 | The tour | `/writepitch:explain` | `$writepitch-explain` |
 
 You can also just say what you want ("here's a job I like", "review my resume for this role"); the right skill is picked from its description.
@@ -142,6 +146,7 @@ You can also just say what you want ("here's a job I like", "review my resume fo
 |---|---|
 | Claude Code | `claude plugin validate` passes; skills, commands and reviewer agents load |
 | Codex | Marketplace adds and the plugin installs with `codex plugin`; reviewer agent files convert to valid Codex agent TOML |
+| Scripts | `python3 -m unittest discover -s tests` covers the network map and recruiter search scripts on the fictional example |
 | Gemini CLI | `gemini extensions validate` passes; the extension installs and lists all skills and the context file. Subagents are a Gemini preview feature and have not yet been run end to end |
 
 ## See it before you use it

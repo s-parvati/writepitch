@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.0
+- Network map (`/writepitch:outreach map`): `scripts/network_map.py` matches your connections export against every target company, past employer and frequent employer, locally. Heat score per company, best contacts and why, partial-match review with `network/company_aliases.md`, and a weekly reconnect plan that feeds the daily plan. The scout reruns it when it adds companies.
+- Recruiter search test (`/writepitch:profile search`): writes the searches a recruiter would likely run and `scripts/recruiter_search.py` scores your pasted profile field by field (FOUND, WEAK, MISSED), suggesting only keywords your facts back and putting unheld target titles in open-to-work settings.
+- Unit tests for both scripts against the fictional example. `.gitignore` blocks real `connections.csv` files.
+
 ## 0.5.0
 - Outreach skill: finds the likely hiring manager, named recruiters, search firms, peers and your own connections (from your connections export) for a role; ranks warm paths; drafts notes and referral blurbs you send; records contacts with labelled sources. `firms` and `network` modes for search-firm rounds and reconnects.
 - Plan skill: a daily plan with reminders and follow-ups due, the best next move per role, facts that would raise scores, pipeline health and a learning plan for closable gaps. Can run every morning, alone or after the scout. Session-state notes so work resumes cleanly.
