@@ -1,6 +1,6 @@
 # Firstname Lastname
 
-City, Region · email@example.com · +1 555 000 0000 · linkedin.com/in/example
+City, Region · email@example.com · +1 555 000 0000 · linkedin.com/in/your-name
 
 ## Summary
 

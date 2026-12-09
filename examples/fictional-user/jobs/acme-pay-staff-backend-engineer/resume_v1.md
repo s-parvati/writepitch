@@ -1,6 +1,6 @@
 # Jordan Lee
 
-Denver, CO · jordan.lee@example.com · github.com/example-jordan
+Denver, CO · jordan.lee@example.com · jordanlee.example.com
 
 ## Summary
 

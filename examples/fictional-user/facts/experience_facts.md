@@ -4,7 +4,7 @@
 - Name: Jordan Lee
 - Email: jordan.lee@example.com
 - Location: Denver, CO
-- Links: github.com/example-jordan
+- Links: jordanlee.example.com
 
 ## Example Freight Co., Senior Software Engineer (Mar 2021 – Present)
 Scope: backend team of 7; tech lead for the billing platform (no direct reports)
