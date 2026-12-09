@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<rect x="0" y="0" width="1200" height="660" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+<text x="40" y="52" font-size="26" font-weight="700" fill="#1f2328">Who reads your resume depends on the role</text>
+<text x="40" y="80" font-size="16" fill="#59636e">NextRole reads each job posting and builds the panel that will judge you. A few examples:</text>
+<rect x="248" y="104" width="224" height="44" rx="8" fill="#1e1b4b"/>
+<text x="360.0" y="132" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Intern</text>
+<rect x="480" y="104" width="224" height="44" rx="8" fill="#1e1b4b"/>
+<text x="592.0" y="132" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Senior engineer</text>
+<rect x="712" y="104" width="224" height="44" rx="8" fill="#1e1b4b"/>
+<text x="824.0" y="132" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">Director</text>
+<rect x="944" y="104" width="224" height="44" rx="8" fill="#1e1b4b"/>
+<text x="1056.0" y="132" font-size="16" font-weight="700" fill="#ffffff" text-anchor="middle">VP Engineering</text>
+<text x="40" y="132" font-size="14" font-weight="700" fill="#59636e" letter-spacing="1">TARGET ROLE</text>
+<text x="40" y="193" font-size="16" font-weight="700" fill="#1f2328">ATS</text>
+<rect x="248" y="156" width="920" height="56" rx="8" fill="#f6f8fa" stroke="#d0d7de"/>
+<text x="708.0" y="190" font-size="15" fill="#1f2328" text-anchor="middle">Every level: does it parse, and are the job's own keywords there where they are true?</text>
+<text x="40" y="258" font-size="16" font-weight="700" fill="#1f2328">Recruiter</text>
+<rect x="248" y="220" width="224" height="64" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="360.0" y="257" font-size="15" fill="#1f2328" text-anchor="middle">Campus recruiter</text>
+<rect x="480" y="220" width="224" height="64" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="592.0" y="257" font-size="15" fill="#1f2328" text-anchor="middle">Technical recruiter</text>
+<rect x="712" y="220" width="224" height="64" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="824.0" y="248" font-size="15" fill="#1f2328" text-anchor="middle">Senior recruiter</text>
+<text x="824.0" y="268" font-size="15" fill="#1f2328" text-anchor="middle">or search firm</text>
+<rect x="944" y="220" width="224" height="64" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="1056.0" y="248" font-size="15" fill="#1f2328" text-anchor="middle">Executive search</text>
+<text x="1056.0" y="268" font-size="15" fill="#1f2328" text-anchor="middle">partner</text>
+<text x="40" y="330" font-size="16" font-weight="700" fill="#4338ca">Hiring manager</text>
+<text x="40" y="348" font-size="12" fill="#4338ca">owns the hire, weighted most</text>
+<rect x="248" y="292" width="224" height="64" rx="8" fill="#eef2ff" stroke="#4f46e5"/>
+<text x="360.0" y="320" font-size="15" fill="#1f2328" text-anchor="middle">Engineering manager</text>
+<text x="360.0" y="340" font-size="15" fill="#1f2328" text-anchor="middle">or tech lead</text>
+<rect x="480" y="292" width="224" height="64" rx="8" fill="#eef2ff" stroke="#4f46e5"/>
+<text x="592.0" y="329" font-size="15" fill="#1f2328" text-anchor="middle">Engineering manager</text>
+<rect x="712" y="292" width="224" height="64" rx="8" fill="#eef2ff" stroke="#4f46e5"/>
+<text x="824.0" y="329" font-size="15" fill="#1f2328" text-anchor="middle">Senior Director or VP</text>
+<rect x="944" y="292" width="224" height="64" rx="8" fill="#eef2ff" stroke="#4f46e5"/>
+<text x="1056.0" y="320" font-size="15" fill="#1f2328" text-anchor="middle">CTO, or the CEO at</text>
+<text x="1056.0" y="340" font-size="15" fill="#1f2328" text-anchor="middle">a smaller company</text>
+<text x="40" y="402" font-size="16" font-weight="700" fill="#1f2328">Panel interviewer</text>
+<rect x="248" y="364" width="224" height="64" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="360.0" y="392" font-size="15" fill="#1f2328" text-anchor="middle">Mid-level engineer</text>
+<text x="360.0" y="412" font-size="15" fill="#1f2328" text-anchor="middle">who would mentor</text>
+<rect x="480" y="364" width="224" height="64" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="592.0" y="392" font-size="15" fill="#1f2328" text-anchor="middle">Staff engineer</text>
+<text x="592.0" y="412" font-size="15" fill="#1f2328" text-anchor="middle">(the technical bar)</text>
+<rect x="712" y="364" width="224" height="64" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="824.0" y="392" font-size="15" fill="#1f2328" text-anchor="middle">Director peer from</text>
+<text x="824.0" y="412" font-size="15" fill="#1f2328" text-anchor="middle">product or platform</text>
+<rect x="944" y="364" width="224" height="64" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="1056.0" y="392" font-size="15" fill="#1f2328" text-anchor="middle">Peer VP, often</text>
+<text x="1056.0" y="412" font-size="15" fill="#1f2328" text-anchor="middle">VP Product</text>
+<text x="40" y="474" font-size="16" font-weight="700" fill="#1f2328">Executive</text>
+<rect x="248" y="436" width="224" height="64" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="360.0" y="473" font-size="15" fill="#8c959f" text-anchor="middle">none</text>
+<rect x="480" y="436" width="224" height="64" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="592.0" y="473" font-size="15" fill="#8c959f" text-anchor="middle">none</text>
+<rect x="712" y="436" width="224" height="64" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="824.0" y="473" font-size="15" fill="#1f2328" text-anchor="middle">VP or CTO</text>
+<rect x="944" y="436" width="224" height="64" rx="8" fill="#ffffff" stroke="#d0d7de"/>
+<text x="1056.0" y="473" font-size="15" fill="#1f2328" text-anchor="middle">CEO, plus CFO or COO</text>
+<text x="40" y="546" font-size="16" font-weight="700" fill="#1f2328">They look for</text>
+<rect x="248" y="508" width="224" height="64" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="360.0" y="536" font-size="15" fill="#1f2328" text-anchor="middle">Projects, code,</text>
+<text x="360.0" y="556" font-size="15" fill="#1f2328" text-anchor="middle">coursework</text>
+<rect x="480" y="508" width="224" height="64" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="592.0" y="536" font-size="15" fill="#1f2328" text-anchor="middle">Systems you built,</text>
+<text x="592.0" y="556" font-size="15" fill="#1f2328" text-anchor="middle">at what scale</text>
+<rect x="712" y="508" width="224" height="64" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="824.0" y="536" font-size="15" fill="#1f2328" text-anchor="middle">Managers of managers,</text>
+<text x="824.0" y="556" font-size="15" fill="#1f2328" text-anchor="middle">delivery, budget</text>
+<rect x="944" y="508" width="224" height="64" rx="8" fill="#dafbe1" stroke="#1a7f37"/>
+<text x="1056.0" y="536" font-size="15" fill="#1f2328" text-anchor="middle">The org you built,</text>
+<text x="1056.0" y="556" font-size="15" fill="#1f2328" text-anchor="middle">business outcomes</text>
+<text x="40" y="602" font-size="14" fill="#59636e">Plus a level check (one rung below, the target, one rung above) and a fact auditor on every review.</text>
+<text x="40" y="624" font-size="14" fill="#59636e">Personas adjust to the posting's "reports to" line, company size and industry. You confirm them before the review runs.</text>
+</svg>

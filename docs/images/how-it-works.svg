@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#59636e"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="640" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#1f2328">How NextRole works</text>
+  <text x="40" y="80" font-size="16" fill="#59636e">Every claim on a resume traces back to a fact you confirmed. Writing and judging are kept apart.</text>
+
+  <!-- truth layer -->
+  <rect x="40" y="104" width="1120" height="164" rx="12" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="64" y="134" font-size="14" font-weight="700" fill="#4338ca" letter-spacing="1">1 · YOUR PRIVATE WORKSPACE: THE ONLY SOURCE OF TRUTH</text>
+  <g font-size="14">
+    <rect x="64" y="152" width="256" height="96" rx="10" fill="#ffffff" stroke="#c7d2fe"/>
+    <text x="84" y="182" font-size="18" font-weight="700" fill="#1f2328">Facts</text>
+    <text x="84" y="206" fill="#59636e">One claim per line, dated.</text>
+    <text x="84" y="226" fill="#59636e">Unclear ones wait for you.</text>
+    <rect x="336" y="152" width="256" height="96" rx="10" fill="#ffffff" stroke="#c7d2fe"/>
+    <text x="356" y="182" font-size="18" font-weight="700" fill="#1f2328">Experiences</text>
+    <text x="356" y="206" fill="#59636e">Your stories, in your words,</text>
+    <text x="356" y="226" fill="#59636e">for summaries and interviews.</text>
+    <rect x="608" y="152" width="256" height="96" rx="10" fill="#ffffff" stroke="#c7d2fe"/>
+    <text x="628" y="182" font-size="18" font-weight="700" fill="#1f2328">Wording rules</text>
+    <text x="628" y="206" fill="#59636e">What you may claim:</text>
+    <text x="628" y="226" fill="#59636e">"budget, not P&amp;L".</text>
+    <rect x="880" y="152" width="256" height="96" rx="10" fill="#ffffff" stroke="#c7d2fe"/>
+    <text x="900" y="182" font-size="18" font-weight="700" fill="#1f2328">Style rules</text>
+    <text x="900" y="206" fill="#59636e">No filler, no AI tells.</text>
+    <text x="900" y="226" fill="#59636e">Checked by a script.</text>
+  </g>
+
+  <!-- arrows down -->
+  <g stroke="#59636e" stroke-width="1.5" fill="none">
+    <path d="M506 268V334" marker-end="url(#a)"/>
+    <path d="M890 268V334" marker-end="url(#a)"/>
+  </g>
+  <text x="516" y="304" font-size="13" fill="#59636e">every claim</text>
+  <text x="900" y="304" font-size="13" fill="#59636e">fact audit</text>
+
+  <!-- pipeline -->
+  <text x="40" y="324" font-size="14" font-weight="700" fill="#1f2328" letter-spacing="1">2 · FOR EACH JOB</text>
+  <g font-size="14" text-anchor="middle">
+    <rect x="40" y="338" width="164" height="84" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="122" y="372" font-size="16" font-weight="700" fill="#1f2328">Verbatim JD</text>
+    <text x="122" y="396" fill="#59636e">saved in full</text>
+
+    <rect x="232" y="338" width="164" height="84" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="314" y="372" font-size="16" font-weight="700" fill="#1f2328">Review panel</text>
+    <text x="314" y="396" fill="#59636e">who will read it</text>
+
+    <rect x="424" y="338" width="164" height="84" rx="10" fill="#fff8c5" stroke="#d4a72c" stroke-width="2"/>
+    <text x="506" y="372" font-size="16" font-weight="700" fill="#1f2328">Outline</text>
+    <text x="506" y="396" fill="#7d4e00">you approve it</text>
+
+    <rect x="616" y="338" width="164" height="84" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="698" y="372" font-size="16" font-weight="700" fill="#1f2328">Write + verify</text>
+    <text x="698" y="396" fill="#59636e">facts, ATS, style</text>
+
+    <rect x="808" y="338" width="164" height="84" rx="10" fill="#eef2ff" stroke="#4f46e5" stroke-width="2"/>
+    <text x="890" y="372" font-size="16" font-weight="700" fill="#1f2328">Blind panel</text>
+    <text x="890" y="396" fill="#4338ca">weighted scores</text>
+
+    <rect x="1000" y="338" width="160" height="84" rx="10" fill="#dafbe1" stroke="#1a7f37" stroke-width="2"/>
+    <text x="1080" y="372" font-size="16" font-weight="700" fill="#1f2328">Ready to apply</text>
+    <text x="1080" y="396" fill="#1a7f37">Markdown or PDF</text>
+  </g>
+  <g stroke="#59636e" stroke-width="1.5" fill="none">
+    <path d="M204 380H228" marker-end="url(#a)"/>
+    <path d="M396 380H420" marker-end="url(#a)"/>
+    <path d="M588 380H612" marker-end="url(#a)"/>
+    <path d="M780 380H804" marker-end="url(#a)"/>
+    <path d="M972 380H996" marker-end="url(#a)"/>
+    <path d="M890 422V450H698V426" marker-end="url(#a)"/>
+  </g>
+  <text x="794" y="468" font-size="13" text-anchor="middle" fill="#59636e">not ready yet: fix with your facts, new version, fresh panel</text>
+
+  <!-- operations -->
+  <text x="40" y="512" font-size="14" font-weight="700" fill="#1f2328" letter-spacing="1">3 · ACROSS YOUR SEARCH</text>
+  <g font-size="14">
+    <rect x="40" y="526" width="352" height="80" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="60" y="556" font-size="16" font-weight="700" fill="#1f2328">Scout</text>
+    <text x="60" y="580" fill="#59636e">Daily or on demand. Only roles verified</text>
+    <text x="60" y="598" fill="#59636e">on the company's own careers page.</text>
+    <rect x="424" y="526" width="352" height="80" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="444" y="556" font-size="16" font-weight="700" fill="#1f2328">Tracker</text>
+    <text x="444" y="580" fill="#59636e">One source of status. Changes only</text>
+    <text x="444" y="598" fill="#59636e">when you say so. Follow-ups due.</text>
+    <rect x="808" y="526" width="352" height="80" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="828" y="556" font-size="16" font-weight="700" fill="#1f2328">Resume versions</text>
+    <text x="828" y="580" fill="#59636e">Every build logged with its scores,</text>
+    <text x="828" y="598" fill="#59636e">and which one you actually sent.</text>
+  </g>
+  <g stroke="#59636e" stroke-width="1.5" fill="none">
+    <path d="M392 566H420" marker-end="url(#a)"/>
+    <path d="M776 566H804" marker-end="url(#a)"/>
+  </g>
+</svg>

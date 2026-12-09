@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e1b4b"/>
+      <stop offset="1" stop-color="#312e81"/>
+    </linearGradient>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#a5b4fc"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="320" rx="20" fill="url(#bg)"/>
+  <text x="64" y="112" font-size="64" font-weight="700" fill="#ffffff" letter-spacing="-1">NextRole</text>
+  <text x="64" y="156" font-size="24" fill="#c7d2fe">Facts-first resumes, judged by the people who will read them.</text>
+  <text x="64" y="190" font-size="17" fill="#a5b4fc">A Claude Code plugin for the whole job hunt: facts, tailored resumes, blind review panels, scouting and tracking.</text>
+  <g font-size="16" font-weight="600" text-anchor="middle">
+    <rect x="64" y="228" width="200" height="52" rx="26" fill="#ffffff" fill-opacity="0.08" stroke="#a5b4fc"/>
+    <text x="164" y="260" fill="#ffffff">Your confirmed facts</text>
+    <path d="M272 254H318" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="326" y="228" width="200" height="52" rx="26" fill="#ffffff" fill-opacity="0.08" stroke="#a5b4fc"/>
+    <text x="426" y="260" fill="#ffffff">Outline you approve</text>
+    <path d="M534 254H580" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="588" y="228" width="200" height="52" rx="26" fill="#ffffff" fill-opacity="0.08" stroke="#a5b4fc"/>
+    <text x="688" y="260" fill="#ffffff">Tailored resume</text>
+    <path d="M796 254H842" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+    <rect x="850" y="228" width="200" height="52" rx="26" fill="#ffffff" fill-opacity="0.08" stroke="#a5b4fc"/>
+    <text x="950" y="260" fill="#ffffff">Blind review panel</text>
+    <path d="M1058 254H1104" stroke="#a5b4fc" stroke-width="2" marker-end="url(#a)"/>
+    <circle cx="1124" cy="254" r="18" fill="#4ade80"/>
+    <path d="M1115 254l6 6l12 -12" stroke="#14532d" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
