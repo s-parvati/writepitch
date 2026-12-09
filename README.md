@@ -70,7 +70,7 @@ When you add a job, NextRole places it on a career ladder and works out who will
 ## Quick start
 
 ```text
-/plugin marketplace add <github-user>/nextrole
+/plugin marketplace add s-parvati/nextrole
 /plugin install nextrole@nextrole
 /nextrole:onboard
 ```
