@@ -1,6 +1,6 @@
 ---
 name: writepitch
-description: Core rules and file map for a facts-first job hunt. Use whenever the user is job hunting, building or tailoring a resume, reviewing a resume against a job description, scouting or tracking job applications, or preparing outreach. Routes to the onboard, facts, jd, outline, build, review, scout, track and explain skills.
+description: Core rules and file map for a facts-first job hunt. Use whenever the user is job hunting, building or tailoring a resume, reviewing a resume against a job description, scouting or tracking job applications, finding recruiters, hiring managers or connections, planning next steps and reminders, updating a LinkedIn profile, or preparing for interviews. Routes to the onboard, facts, jd, outline, build, review, scout, outreach, track, plan, interview, profile and explain skills.
 ---
 
 # WritePitch: core rules
@@ -20,7 +20,7 @@ Read this file before any other WritePitch skill does real work.
 | Do's and don'ts | Wording rules (personal: what the user may and may not claim) and style rules (shared: banned words, bullet shape, rhythm). | `rules/wording_rules.md`, `rules/style_rules.md` |
 | Weighted reviewers | A blind panel whose personas are derived from the target role and the JD, plus a fact auditor that alone sees the fact files. | defined per job in `jobs/<job>/panel.md`; weights in `config.md` |
 
-Around them: `profile/search_profile.md` (targets and preferences), `tracker/` (applications and the closed ledger), `scout/` (seen log and target companies), `resumes/` (master and version index) and `jobs/<job>/` (one folder per posting).
+Around them: `profile/` (targets, preferences, keyword bank, profile advice), `tracker/` (applications and the closed ledger), `scout/` (seen log and target companies), `network/` (contacts and your connections export), `interview/` (story bank and practice), `plan/` and `state/` (learning plan and session notes), `resumes/` (master and version index) and `jobs/<job>/` (one folder per posting).
 
 ## Workspace
 
@@ -43,7 +43,13 @@ job-hunt-workspace/
   jobs/<company>-<role>/     JD_VERBATIM.md  panel.md  outline.md  resume_v1.md ...  reviews/
   tracker/application_tracker.md  tracker/closed_ledger.md
   scout/scout_seen.md        scout/target_companies.md
+  network/contacts.md        network/connections.csv (optional, your export)
+  interview/story_bank.md    interview/cue_cards.md  interview/rehearsal_script.md
+  plan/learning_plan.md      state/session_state.md
+  profile/keyword_bank.md    profile/profile_recommendations.md
 ```
+
+Start every session by reading `state/session_state.md`, and rewrite it at milestones (see `writepitch-plan`).
 
 ## Non-negotiable rules
 
@@ -68,7 +74,11 @@ job-hunt-workspace/
 | Get the tailored resume written | `writepitch-build` |
 | Have the resume reviewed, or say they intend to apply | `writepitch-review` |
 | Find new roles | `writepitch-scout` |
-| See or change application status, follow-ups | `writepitch-track` |
+| Find the hiring manager, recruiters, search firms or their own connections; draft a note | `writepitch-outreach` |
+| See or change application status | `writepitch-track` |
+| Know what to do today, reminders, follow-ups due, a weekly review, a learning plan | `writepitch-plan` |
+| Prepare for a screen or interview, practise stories | `writepitch-interview` |
+| Improve their LinkedIn or public profile, keywords, a cover note | `writepitch-profile` |
 | Understand how WritePitch works | `writepitch-explain` |
 
 How the user calls a skill in each tool:

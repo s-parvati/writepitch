@@ -1,0 +1,4 @@
+description = "Build your story bank, prep for a screen or interview, or practise with marked answers"
+prompt = """
+Use the writepitch-interview skill from the WritePitch extension. Arguments: {{args}}
+"""

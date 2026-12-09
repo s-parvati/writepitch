@@ -1,0 +1,4 @@
+description = "Today's plan - reminders, follow-ups due and recommended next steps across every role"
+prompt = """
+Use the writepitch-plan skill from the WritePitch extension. Arguments: {{args}}
+"""

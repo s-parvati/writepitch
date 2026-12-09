@@ -15,5 +15,4 @@ Last updated: YYYY-MM-DD
 |---|---|---|---|---|---|---|---|---|---|
 
 ## Contacts
-| Date | Company | Person | Title | Channel | Source | Status |
-|---|---|---|---|---|---|---|
+People for each role live in `network/contacts.md`. Put their names in the Notes column here.

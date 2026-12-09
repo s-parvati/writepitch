@@ -1,14 +1,14 @@
 {
   "name": "writepitch",
-  "version": "0.4.0",
-  "description": "A facts-first job hunt: build a verified fact base, tailor a resume per job through an approved outline, run a blind panel of weighted reviewers (ATS, recruiter, hiring manager and more) plus a fact audit, scout verified roles and track every application.",
+  "version": "0.5.0",
+  "description": "A facts-first job hunt: build a verified fact base, tailor a resume per job through an approved outline, run a blind panel of weighted reviewers plus a fact audit, scout verified roles, find recruiters, hiring managers and warm paths, plan daily next steps with reminders, and prepare for interviews.",
   "extensions": {
     "com.openai": {
       "onboardingSkill": "./skills/writepitch-onboard/SKILL.md",
       "interface": {
         "displayName": "WritePitch",
         "shortDescription": "Facts-first resumes, judged by a blind panel of the people who will read them.",
-        "longDescription": "A facts-first job hunt: build a verified fact base, tailor a resume per job through an approved outline, run a blind panel of weighted reviewers (ATS, recruiter, hiring manager and more) plus a fact audit, scout verified roles and track every application.",
+        "longDescription": "A facts-first job hunt: build a verified fact base, tailor a resume per job through an approved outline, run a blind panel of weighted reviewers plus a fact audit, scout verified roles, find recruiters, hiring managers and warm paths, plan daily next steps with reminders, and prepare for interviews.",
         "developerName": "WritePitch contributors",
         "category": "Productivity",
         "websiteURL": "https://github.com/s-parvati/writepitch",

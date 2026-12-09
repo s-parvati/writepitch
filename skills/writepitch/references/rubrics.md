@@ -59,6 +59,7 @@ Level calibration is reported beside the score, not averaged in.
 
 Each round: apply the agreed fixes, bump the version, run a fresh blind panel (reviewers never see earlier scores), then compare with the previous round.
 
+- **Frozen prompts:** within one job, every round uses the same reviewer prompts and personas from `panel.md`, so scores compare. If the prompts or personas change, re-score the previous version with the new prompts first and log both, or the comparison is meaningless.
 - **Noise:** the same reviewer on the same resume can move up to about 1 point between runs. Treat differences under 0.3 in the readiness score as a tie. For a final check before applying, the user can ask for three runs per reviewer and use the mean.
 - **Regressions:** after every round, list anything that got worse or any claim that lost its supporting bullet.
 - **Stop when** any of these is true, then tell the user why you stopped:

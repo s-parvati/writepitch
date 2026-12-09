@@ -31,7 +31,16 @@ A reviewer that watched the resume being built grades the intent, not the page. 
 - **Tracker** (`tracker/application_tracker.md`) is the only source of status. States change only on the user's word.
 - **Closed ledger** keeps one line per closed role; the saved JD is deleted after.
 - **Scout** reads the profile, tracker and seen log, searches company careers pages and ATS boards (or the user's own job sites in browser mode), reports only roles verified on the company's own site, and adds strong ones to the tracker as TARGET.
-- **Resume index** logs every version, what changed from the master, its scores and whether it was sent.
+- **Resume index** logs every version, what changed from the master (each change tagged FACT or SAID), its scores and whether it was sent. Reviewer prompts are frozen within a job so scores compare across rounds.
+- **Scout** also searches job boards (LinkedIn, Indeed, Wellfound, Built In, niche and executive boards) and, for roles rated 7 or more, notes the warmest visible path.
+- **Outreach** (`network/contacts.md`) finds the likely hiring manager (title from the panel), named recruiters, search firms and peers through public business sources, matches the company against the user's own connections export (`network/connections.csv`) and past employers, ranks warm paths, and drafts notes the user sends. Contact details are labelled PUBLISHED, PATTERN GUESS, USER LIST or NONE FOUND. A `firms` mode runs a search-firm round; a `network` mode lists people to reconnect with.
+- **Plan** reads every file and gives one short list: due today, ready to send, unconfirmed, the best next move per role, facts that would raise scores, pipeline health, and a step from the learning plan. It sets follow-up dates and can run every morning, alone or after the scout. `state/session_state.md` holds working notes so any session resumes cleanly.
+- **Interview** turns facts and stories into a story bank (pitch, question map, stats ledger), cue cards, a rehearsal script, per-round prep for a company, mock practice that marks each answer, and a debrief that feeds the tracker and contacts.
+- **Profile** checks a LinkedIn or other public profile against the facts, keeps a keyword bank of backed and unbacked terms, and drafts cover notes.
+
+## The daily loop
+
+Scout (new verified roles) → Plan (what to do today) → the user acts (applies, sends, interviews) and says so → Track and Outreach record it and set follow-ups → next morning's plan picks them up. WritePitch never takes the acting step itself.
 
 ## Repo layout
 
@@ -43,7 +52,7 @@ plugin.json              Codex: plugin manifest
 .agents/plugins/         Codex: marketplace.json
 gemini-extension.json    Gemini CLI: extension manifest
 GEMINI.md                Gemini CLI: always-loaded context
-skills/                  writepitch (core rules + references) and writepitch-onboard, -facts, -jd, -outline, -build, -review, -scout, -track, -explain
+skills/                  writepitch (core rules + references) and writepitch-onboard, -facts, -jd, -outline, -build, -review, -scout, -outreach, -track, -plan, -interview, -profile, -explain
 agents/                  reviewer subagents (Claude Code and Gemini CLI load these directly; Codex gets them via the review skill or scripts/install_codex_agents.py)
 commands/                Claude Code slash commands (*.md); commands/writepitch/*.toml for Gemini CLI
 templates/               workspace files copied on onboarding; _job/ holds per-job templates

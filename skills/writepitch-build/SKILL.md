@@ -16,6 +16,9 @@ Only build from an outline the user approved (`jobs/<job>/outline.md`). If none 
 - Start from `resumes/master.md`, not from another tailored resume. Stay close to master wording; every change is listed in the outline.
 - Write markdown that renders cleanly: `#` name, a contact line, `##` section headings, `###` role lines (`Title | Employer | Location`, then dates on the next line), `-` bullets. No tables, no images, no HTML.
 - Save as the next version: `jobs/<job>/resume_v<N>.md`. Never overwrite an earlier version.
+- Tag every change from the previous version FACT (with its fact source) or SAID (the user's statement, with the date). A change you cannot trace is reverted and raised with the user.
+- Keywords come from `profile/keyword_bank.md` and the JD; use only terms marked backed.
+- A cover note, if wanted, is written with `writepitch-profile cover <job>`.
 
 ## 2. Self-verify (always, before showing)
 

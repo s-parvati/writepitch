@@ -37,6 +37,8 @@ Ask in small groups of two to five questions, never one long form. Use a multipl
 
 Ask for a base resume (PDF, DOCX or pasted text) and anything else: LinkedIn text, performance reviews, project notes, portfolio links. Messy is fine. To read a PDF use `pdftotext -layout`; for DOCX use `pandoc -t plain`.
 
+Optional, and helpful for outreach: ask for an export of their professional connections (for example, LinkedIn: Settings, Data privacy, Get a copy of your data, Connections). Save it as `network/connections.csv`. Explain that it stays in their workspace and is used only to find warm paths into companies they target. Also ask for former managers and colleagues they would happily contact.
+
 ## 5. Extract facts → `facts/experience_facts.md`
 
 Follow the `writepitch-facts` skill: pull every claim into the fact file by role, mark each CONFIRMED (clearly stated in a source the user gave or by the user) or RECONCILE (ambiguous, inconsistent between sources, or a number with no baseline). List every claim with no number, scope or outcome. Flag date or title mismatches between sources.
@@ -58,4 +60,10 @@ Build a neutral master from the fact base, following `WRITEPITCH_ROOT/skills/wri
 Run the `writepitch-explain` skill in short form, then offer the next steps:
 1. Paste a job link or text to see who will judge you and how you would pitch (`writepitch-jd`).
 2. Set up scouting, on demand or daily, with web search or through their own browser on the job sites they use (`writepitch-scout setup`).
-3. Keep building facts (`writepitch-facts`).
+3. Get a daily plan with reminders and follow-ups, on demand or scheduled each morning, optionally after the scout (`writepitch-plan remind`).
+4. Find the people around a role and the warmest way in, or start a search-firm round (`writepitch-outreach`).
+5. Review their LinkedIn or other public profile against the facts (`writepitch-profile`).
+6. Build their interview story bank (`writepitch-interview bank`).
+7. Keep building facts (`writepitch-facts`).
+
+Write `state/session_state.md` with what was set up and what is open.

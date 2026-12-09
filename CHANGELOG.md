@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.5.0
+- Outreach skill: finds the likely hiring manager, named recruiters, search firms, peers and your own connections (from your connections export) for a role; ranks warm paths; drafts notes and referral blurbs you send; records contacts with labelled sources. `firms` and `network` modes for search-firm rounds and reconnects.
+- Plan skill: a daily plan with reminders and follow-ups due, the best next move per role, facts that would raise scores, pipeline health and a learning plan for closable gaps. Can run every morning, alone or after the scout. Session-state notes so work resumes cleanly.
+- Interview skill: story bank with pitch, question map and stats ledger; cue cards and rehearsal script; prep per company and round; mock practice that marks answers; debrief.
+- Profile skill: LinkedIn or public profile review against your facts, a keyword bank of backed terms, cover notes.
+- Scout searches named job boards as well as career pages and flags warm paths for strong matches. Build tags every change FACT or SAID. Reviewer prompts are frozen within a job.
+- README and architecture updated, new warm-paths diagram, fictional contacts and plan examples.
+
 ## 0.4.0
 - Renamed to WritePitch to avoid clashing with existing job-search products and trademarks. Commands are now `/writepitch:<step>` (Claude Code, Gemini CLI) and `$writepitch-<step>` (Codex).
 

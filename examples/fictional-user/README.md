@@ -9,3 +9,5 @@ What to look at:
 - `rules/wording_rules.md`: rules that came out of the challenge round.
 - `jobs/acme-pay-staff-backend-engineer/panel.md`: the review panel derived from the role and JD.
 - `jobs/acme-pay-staff-backend-engineer/reviews/v1/summary.md`: a reconciled review round.
+- `network/contacts.md`: people found for the Acme Pay role, ranked by path, with a drafted referral ask.
+- `plan/today_2026-01-22.md`: what a daily plan looks like.

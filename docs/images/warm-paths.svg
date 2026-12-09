@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#59636e"/></marker>
+  </defs>
+  <rect x="0" y="0" width="1200" height="520" rx="16" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#1f2328">From a posting to a person, and a plan for today</text>
+  <text x="40" y="80" font-size="16" fill="#59636e">Public business sources and your own connections export only. WritePitch drafts; you send.</text>
+
+  <!-- left: inputs -->
+  <g font-size="14">
+    <rect x="40" y="110" width="260" height="110" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="60" y="140" font-size="16" font-weight="700" fill="#1f2328">Verified role</text>
+    <text x="60" y="164" fill="#59636e">from the scout or a link</text>
+    <text x="60" y="186" fill="#59636e">you paste. Fit 7 or more.</text>
+    <rect x="40" y="236" width="260" height="110" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="60" y="266" font-size="16" font-weight="700" fill="#1f2328">Review panel</text>
+    <text x="60" y="290" fill="#59636e">tells us which title the</text>
+    <text x="60" y="312" fill="#59636e">hiring manager likely holds.</text>
+    <rect x="40" y="362" width="260" height="110" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="60" y="392" font-size="16" font-weight="700" fill="#1f2328">Your network</text>
+    <text x="60" y="416" fill="#59636e">your connections export,</text>
+    <text x="60" y="438" fill="#59636e">former employers, schools.</text>
+  </g>
+  <g stroke="#59636e" stroke-width="1.5" fill="none">
+    <path d="M300 165C330 165 330 290 356 290" marker-end="url(#a)"/>
+    <path d="M300 291H356" marker-end="url(#a)"/>
+    <path d="M300 417C330 417 330 292 356 292" marker-end="url(#a)"/>
+  </g>
+
+  <!-- middle: ranked paths -->
+  <rect x="360" y="110" width="440" height="362" rx="12" fill="#eef2ff" stroke="#c7d2fe"/>
+  <text x="384" y="140" font-size="14" font-weight="700" fill="#4338ca" letter-spacing="1">WARM PATHS, BEST FIRST</text>
+  <g font-size="15" fill="#1f2328">
+    <circle cx="398" cy="178" r="13" fill="#1a7f37"/><text x="398" y="183" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">1</text>
+    <text x="424" y="183">A connection or former colleague there</text>
+    <circle cx="398" cy="228" r="13" fill="#1a7f37"/><text x="398" y="233" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">2</text>
+    <text x="424" y="233">A connection who knows the hiring manager</text>
+    <circle cx="398" cy="278" r="13" fill="#4f46e5"/><text x="398" y="283" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">3</text>
+    <text x="424" y="283">The likely hiring manager, directly</text>
+    <circle cx="398" cy="328" r="13" fill="#4f46e5"/><text x="398" y="333" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">4</text>
+    <text x="424" y="333">The named recruiter or a search firm</text>
+    <circle cx="398" cy="378" r="13" fill="#8c959f"/><text x="398" y="383" text-anchor="middle" fill="#fff" font-weight="700" font-size="13">5</text>
+    <text x="424" y="383">Peers on the team (ask about the work)</text>
+  </g>
+  <text x="384" y="428" font-size="13" fill="#59636e">Every contact detail is labelled PUBLISHED (with source),</text>
+  <text x="384" y="448" font-size="13" fill="#59636e">PATTERN GUESS (unverified) or NONE FOUND.</text>
+
+  <path d="M800 291H856" stroke="#59636e" stroke-width="1.5" fill="none" marker-end="url(#a)"/>
+
+  <!-- right: outputs -->
+  <g font-size="14">
+    <rect x="860" y="110" width="300" height="110" rx="12" fill="#fff8c5" stroke="#d4a72c"/>
+    <text x="880" y="140" font-size="16" font-weight="700" fill="#1f2328">Short notes, drafted</text>
+    <text x="880" y="164" fill="#59636e">one or two of your facts, one ask,</text>
+    <text x="880" y="186" fill="#59636e">a referral blurb a friend can forward.</text>
+    <rect x="860" y="236" width="300" height="110" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="880" y="266" font-size="16" font-weight="700" fill="#1f2328">Contacts and tracker</text>
+    <text x="880" y="290" fill="#59636e">found, drafted, sent (on your word),</text>
+    <text x="880" y="312" fill="#59636e">replied. Follow-up dates set.</text>
+    <rect x="860" y="362" width="300" height="110" rx="12" fill="#dafbe1" stroke="#1a7f37"/>
+    <text x="880" y="392" font-size="16" font-weight="700" fill="#1f2328">Today's plan</text>
+    <text x="880" y="416" fill="#59636e">what is due, what to send, which</text>
+    <text x="880" y="438" fill="#59636e">fact would raise a score, who to prep for.</text>
+  </g>
+  <g stroke="#59636e" stroke-width="1.5" fill="none">
+    <path d="M1010 220V232" marker-end="url(#a)"/>
+    <path d="M1010 346V358" marker-end="url(#a)"/>
+  </g>
+</svg>

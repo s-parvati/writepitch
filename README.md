@@ -7,12 +7,12 @@
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-4f46e5">
   <img alt="Codex plugin" src="https://img.shields.io/badge/Codex-plugin-10a37f">
   <img alt="Gemini CLI extension (beta)" src="https://img.shields.io/badge/Gemini%20CLI-extension%20(beta)-1a73e8">
-  <img alt="Version 0.4.0" src="https://img.shields.io/badge/version-0.4.0-lightgrey">
+  <img alt="Version 0.5.0" src="https://img.shields.io/badge/version-0.5.0-lightgrey">
 </p>
 
 **WritePitch is a plugin for Claude Code, Codex and Gemini CLI that runs your job hunt on one rule: nothing goes on your resume unless you can back it up.**
 
-It builds a record of what you have actually done, tailors a resume to each job from an outline you approve, and then hands the draft to a blind panel of reviewers played by the people who will really read it: the applicant tracking system, the recruiter, the hiring manager and the interviewers. It tells you where they agree, where they disagree, and what would change their minds. It also scouts verified openings and tracks every application, including which resume version you sent.
+It builds a record of what you have actually done, tailors a resume to each job from an outline you approve, and then hands the draft to a blind panel of reviewers played by the people who will really read it: the applicant tracking system, the recruiter, the hiring manager and the interviewers. It tells you where they agree, where they disagree, and what would change their minds. Around the resume, it runs the rest of the search: it scours job boards and company career pages for verified openings, finds the likely hiring manager, recruiters, search firms and people you already know at each company, ranks the warmest way in and drafts the notes, tracks every application (including which resume version you sent), gives you a daily plan with reminders, and prepares you for each interview from the same facts.
 
 It is built for tech roles, from intern to CTO, and works for any job.
 
@@ -31,6 +31,8 @@ Most AI resume tools make you sound impressive. Recruiters can tell, and hiring 
 | "Spearheaded cross-functional synergies" | A style scan that removes buzzwords, repetitive bullet shapes and AI tells |
 | One generic score | A panel matched to the role and the posting, weighted toward the person who owns the hire |
 | Forgets what you sent where | A tracker and a version log: which resume went to which job, and what is due next |
+| Leaves networking to you | Finds the likely hiring manager, recruiters, search firms and your own connections at the company, ranks warm paths and drafts notes you send |
+| Stops at the resume | A daily plan with reminders and follow-ups, a story bank and prep for each interview round, and a profile check against your facts |
 
 ---
 
@@ -47,7 +49,7 @@ When you add a job, WritePitch places it on a career ladder and works out who wi
 ## The architecture
 
 <p align="center">
-  <img src="docs/images/how-it-works.svg" alt="Your private workspace feeds a per-job pipeline: verbatim JD, review panel, outline you approve, write and verify, blind panel, ready to apply" width="100%">
+  <img src="docs/images/how-it-works.svg" alt="Your private workspace feeds a per-job pipeline: verbatim JD, review panel, outline you approve, write and verify, blind panel, ready to apply. Across the search: scout, outreach, tracker, daily plan, interview prep" width="100%">
 </p>
 
 1. **Facts.** Your history, one claim per line. Anything unclear stays an open question and is never used until you answer it. During onboarding, WritePitch pushes back the way a skeptical hiring manager would: whose number is that, from what baseline, at what scale?
@@ -68,6 +70,22 @@ When you add a job, WritePitch places it on a career ladder and works out who wi
 - **Two hard gates.** It is not ready, whatever the score, until the ATS can parse it and the fact auditor finds zero unsupported claims.
 - **Honest about noise.** The same reviewer can swing by about a point between runs, so changes under 0.3 count as ties. For the final check you can run each reviewer three times.
 - **Knows when to stop.** WritePitch iterates until you hit your target score, or two rounds in a row stop helping, or every remaining gap is something only a new fact can fix. Then it tells you which facts would move the needle.
+
+---
+
+## Beyond the resume: find, reach, track, prepare
+
+<p align="center">
+  <img src="docs/images/warm-paths.svg" alt="A verified role, the review panel and your network feed a ranked list of warm paths; WritePitch drafts short notes, records contacts and follow-ups, and builds today's plan" width="100%">
+</p>
+
+- **Scout.** On demand or every morning, it searches job boards (LinkedIn, Indeed, Wellfound, Built In, niche and executive boards) and the career pages of companies you pick, through web search or your own signed-in browser. A role counts only when it is live on the company's own careers page or ATS. Each one gets an honest fit score and its main gap.
+- **Outreach.** For a role worth chasing, it looks for the likely hiring manager (the panel says which title), the named recruiter, relevant search firms and peers, then matches the company against your own connections export and past employers. It ranks the warm paths, drafts a short note for the best two or three and a referral blurb a friend can forward, and sets follow-up dates. There is also a search-firm round for senior roles and a reconnect list for people not tied to a posting.
+- **Daily plan and reminders.** One short list: what is due today, what is ready to send, what you still need to confirm, the best next move on each open role, the facts that would raise your scores, and a learning plan for gaps you can close. Schedule it every morning, alone or after the scout.
+- **Interview prep.** Your stories become a story bank with a 60-second pitch, a question map and a stats ledger, plus cue cards and a read-aloud script. Before each round you get prep for that company: how to play it, likely questions, questions to ask, what not to say. Mock practice marks every answer (unsupported claim, too long, vague ownership, good).
+- **Profile.** Your LinkedIn or other public profile is checked against your facts, with a rewrite and a list of titles and dates to reconcile. A keyword bank marks which terms your facts back. Cover notes on request.
+
+**Hard limits.** WritePitch never applies, sends, connects or creates accounts for you, and nothing is marked applied or sent until you say so. People are found only through public business sources and the connections export you choose to give it: no data brokers, people-search sites or personal contact details.
 
 ---
 
@@ -98,7 +116,7 @@ Output is Markdown by default. For DOCX or PDF, install `python-docx` (and Libre
 
 ## Quick start
 
-Start with onboarding. It asks what you are looking for (titles, level, industries, location, pay, deal-breakers), reads your current resume, extracts your facts, challenges them with you, and builds a neutral master resume. Then add a job, approve an outline, build, review and track.
+Start with onboarding. It asks what you are looking for (titles, level, industries, location, pay, deal-breakers), reads your current resume, extracts your facts, challenges them with you, and builds a neutral master resume. Then add a job, approve an outline, build, review, reach out, track and prepare.
 
 | Step | Claude Code and Gemini CLI | Codex |
 |---|---|---|
@@ -108,8 +126,12 @@ Start with onboarding. It asks what you are looking for (titles, level, industri
 | Approve how you'll pitch | `/writepitch:outline <job>` | `$writepitch-outline` |
 | Write a new resume version and self-check it | `/writepitch:build <job>` | `$writepitch-build` |
 | Blind weighted panel plus fact audit, iterated | `/writepitch:review <job>` | `$writepitch-review` |
-| Find roles verified on company careers pages | `/writepitch:scout` | `$writepitch-scout` |
-| Follow-ups due, status changes, closing roles | `/writepitch:track` | `$writepitch-track` |
+| Find roles on job boards, verified on company careers pages | `/writepitch:scout` | `$writepitch-scout` |
+| Find the hiring manager, recruiters, search firms and your connections; draft notes | `/writepitch:outreach <job>` | `$writepitch-outreach` |
+| Status changes and closing roles | `/writepitch:track` | `$writepitch-track` |
+| Today's plan: reminders, follow-ups, next steps | `/writepitch:plan` | `$writepitch-plan` |
+| Story bank, prep for a round, mock practice | `/writepitch:interview` | `$writepitch-interview` |
+| LinkedIn or profile review, keyword bank, cover note | `/writepitch:profile` | `$writepitch-profile` |
 | The tour | `/writepitch:explain` | `$writepitch-explain` |
 
 You can also just say what you want ("here's a job I like", "review my resume for this role"); the right skill is picked from its description.
@@ -132,7 +154,7 @@ Your facts, resumes, applications and contacts live in a workspace folder on you
 
 ## Make it yours
 
-Weights, target score, round limits and scouting mode live in your workspace's `config.md`. Edit the style rules freely. To add a career ladder or a new reviewer, see [docs/CUSTOMIZING.md](docs/CUSTOMIZING.md). The full design is in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+Weights, target score, round limits, scouting mode, plan schedule and follow-up timing live in your workspace's `config.md`. Edit the style rules freely. To add a career ladder or a new reviewer, see [docs/CUSTOMIZING.md](docs/CUSTOMIZING.md). The full design is in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## Contributing
 

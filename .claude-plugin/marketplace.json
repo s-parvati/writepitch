@@ -1,14 +1,20 @@
 {
   "name": "writepitch",
   "description": "WritePitch: a facts-first job hunt plugin for Claude Code.",
-  "owner": { "name": "WritePitch contributors" },
+  "owner": {
+    "name": "WritePitch contributors"
+  },
   "plugins": [
     {
       "name": "writepitch",
       "source": "./",
       "description": "Facts-first resumes, a blind weighted review panel, verified job scouting and application tracking.",
       "category": "productivity",
-      "tags": ["resume", "job-search", "career"]
+      "tags": [
+        "resume",
+        "job-search",
+        "career"
+      ]
     }
   ]
 }
