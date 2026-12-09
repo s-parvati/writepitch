@@ -1,0 +1,9 @@
+# Your personal job-hunt files must never be committed.
+job-hunt-workspace/
+*-workspace/
+workspace/
+*.pdf
+*.docx
+!examples/**/*.md
+__pycache__/
+.DS_Store

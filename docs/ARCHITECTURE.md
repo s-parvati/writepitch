@@ -1,0 +1,46 @@
+# Architecture
+
+NextRole separates what is true about you from how it is said, and separates writing from judging.
+
+## Layers
+
+| Layer | Holds | Why it is separate |
+|---|---|---|
+| Facts (`facts/experience_facts.md`) | Atomic, dated claims per role, each CONFIRMED or RECONCILE | One place to correct a number; every output inherits the fix |
+| Experiences (`facts/stories.md`) | Stories in your words | Interviews and summaries need narrative, which facts alone do not give |
+| Wording rules (`rules/wording_rules.md`) | Personal lines you must not cross, with reasons | Stops the drift from "supported" to "led" across many drafts |
+| Style rules (`rules/style_rules.md`) | Banned words, rhythm, grounding | Keeps writing plain and human; checked by a script |
+| Review panel (`jobs/<job>/panel.md` + agents) | Personas derived from the role and JD, with weights | The resume is judged by the people who will actually read it |
+
+## Per-job pipeline
+
+1. **Capture** the full JD verbatim. Summaries never stand in for it, and reviewers get it unedited.
+2. **Panel.** Place the role on a ladder (engineering IC, engineering management, product, data, design, or a generic fallback), derive the recruiter, hiring manager, panel interviewer and skip-level personas, adjust for the JD's "reports to" line, company stage and industry, and show the user. See `skills/nextrole/references/personas.md`.
+3. **Outline** with requirements, facts, gaps, cuts, positioning and an honest fit score. The user approves.
+4. **Write** from the master resume, as a new version. **Self-verify**: fact trace, wording rules, parse, keywords, style scan.
+5. **Review** with blind subagents in parallel. Only the fact auditor sees the facts, and it does not see the JD.
+6. **Reconcile** into one tagged table, compute the weighted readiness score, check the gates, compare with the last round, and iterate until a stop rule fires. See `skills/nextrole/references/rubrics.md`.
+7. **Deliver** Markdown, plus DOCX or PDF if asked; log the version; update the tracker.
+
+## Why blind reviewers
+
+A reviewer that watched the resume being built grades the intent, not the page. Each reviewer here is a fresh subagent with only the page, the JD, its persona card and a short list of standing facts. Reviewers do not see each other's reports, which avoids anchoring. Run-to-run noise is real (up to about one point per reviewer), so differences under 0.3 in the readiness score are treated as ties, and a three-run mean is available for the final check.
+
+## Operations
+
+- **Tracker** (`tracker/application_tracker.md`) is the only source of status. States change only on the user's word.
+- **Closed ledger** keeps one line per closed role; the saved JD is deleted after.
+- **Scout** reads the profile, tracker and seen log, searches company careers pages and ATS boards (or the user's own job sites in browser mode), reports only roles verified on the company's own site, and adds strong ones to the tracker as TARGET.
+- **Resume index** logs every version, what changed from the master, its scores and whether it was sent.
+
+## Repo layout
+
+```
+.claude-plugin/   plugin.json, marketplace.json
+skills/           nextrole (core rules + references), onboard, facts, jd, outline, build, review, scout, track, explain
+agents/           ats, recruiter, hiring-manager, panel-interviewer, executive, level-calibration reviewers; fact-auditor
+templates/        workspace files copied on onboarding; _job/ holds per-job templates
+scripts/          style_scan.py, render_resume.py
+examples/         a fictional workspace
+docs/             this file, PRIVACY.md, CUSTOMIZING.md
+```

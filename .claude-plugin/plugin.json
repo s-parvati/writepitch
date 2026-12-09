@@ -1,0 +1,9 @@
+{
+  "name": "nextrole",
+  "displayName": "NextRole",
+  "version": "0.1.0",
+  "description": "A facts-first job hunt: build a verified fact base, tailor a resume per job through an approved outline, run a blind panel of weighted reviewers (ATS, recruiter, hiring manager and more) plus a fact audit, scout verified roles and track every application.",
+  "author": { "name": "NextRole contributors" },
+  "license": "MIT",
+  "keywords": ["resume", "job-search", "career", "ats", "interview", "job-hunt", "recruiting"]
+}
