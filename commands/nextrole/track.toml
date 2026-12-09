@@ -1,4 +1,0 @@
-description = "Show follow-ups due and update application status"
-prompt = """
-Use the nextrole-track skill from the NextRole extension. Arguments: {{args}}
-"""

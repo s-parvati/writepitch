@@ -1,4 +1,0 @@
-description = "Add, fix and challenge your career facts and stories"
-prompt = """
-Use the nextrole-facts skill from the NextRole extension. Arguments: {{args}}
-"""

@@ -1,17 +1,17 @@
 {
-  "name": "nextrole",
-  "version": "0.2.0",
+  "name": "coldread",
+  "version": "0.3.0",
   "description": "A facts-first job hunt: build a verified fact base, tailor a resume per job through an approved outline, run a blind panel of weighted reviewers (ATS, recruiter, hiring manager and more) plus a fact audit, scout verified roles and track every application.",
   "extensions": {
     "com.openai": {
-      "onboardingSkill": "./skills/nextrole-onboard/SKILL.md",
+      "onboardingSkill": "./skills/coldread-onboard/SKILL.md",
       "interface": {
-        "displayName": "NextRole",
+        "displayName": "ColdRead",
         "shortDescription": "Facts-first resumes, judged by a blind panel of the people who will read them.",
         "longDescription": "A facts-first job hunt: build a verified fact base, tailor a resume per job through an approved outline, run a blind panel of weighted reviewers (ATS, recruiter, hiring manager and more) plus a fact audit, scout verified roles and track every application.",
-        "developerName": "NextRole contributors",
+        "developerName": "ColdRead contributors",
         "category": "Productivity",
-        "websiteURL": "https://github.com/s-parvati/nextrole",
+        "websiteURL": "https://github.com/s-parvati/coldread",
         "defaultPrompt": "Help me get started with my job search"
       }
     }

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render a NextRole markdown resume to an ATS-safe DOCX and, optionally, PDF.
+"""Render a ColdRead markdown resume to an ATS-safe DOCX and, optionally, PDF.
 
 Usage:
   python3 render_resume.py resume_v3.md --format docx|pdf|both [--out DIR] [--name Firstname_Lastname_Resume_Company_Role]

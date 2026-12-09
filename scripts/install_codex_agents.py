@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Install NextRole's reviewer agents as Codex custom agents (optional).
+"""Install ColdRead's reviewer agents as Codex custom agents (optional).
 
 Codex plugins do not ship agents, so this copies each file in agents/ to a Codex
 custom-agent TOML file. Run once after installing the plugin:

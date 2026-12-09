@@ -1,6 +1,6 @@
 ---
 name: Early user feedback
-about: Tell us how NextRole worked for you
+about: Tell us how ColdRead worked for you
 title: "[feedback] "
 labels: feedback
 ---

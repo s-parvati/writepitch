@@ -1,4 +1,0 @@
-description = "Run the blind weighted review panel and fact audit, then iterate"
-prompt = """
-Use the nextrole-review skill from the NextRole extension. Arguments: {{args}}
-"""

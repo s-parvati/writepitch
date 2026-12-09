@@ -1,10 +1,10 @@
 {
-  "name": "nextrole",
-  "description": "NextRole: a facts-first job hunt plugin for Claude Code.",
-  "owner": { "name": "NextRole contributors" },
+  "name": "coldread",
+  "description": "ColdRead: a facts-first job hunt plugin for Claude Code.",
+  "owner": { "name": "ColdRead contributors" },
   "plugins": [
     {
-      "name": "nextrole",
+      "name": "coldread",
       "source": "./",
       "description": "Facts-first resumes, a blind weighted review panel, verified job scouting and application tracking.",
       "category": "productivity",

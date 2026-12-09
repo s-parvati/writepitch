@@ -1,4 +1,0 @@
-description = "Write the tailored resume as a new version and self-check it"
-prompt = """
-Use the nextrole-build skill from the NextRole extension. Arguments: {{args}}
-"""

@@ -1,0 +1,4 @@
+description = "Run the blind weighted review panel and fact audit, then iterate"
+prompt = """
+Use the coldread-review skill from the ColdRead extension. Arguments: {{args}}
+"""

@@ -1,6 +1,6 @@
 ---
-description: Set up NextRole: workspace, target profile, resume intake and fact base
+description: Set up ColdRead: workspace, target profile, resume intake and fact base
 argument-hint: "[workspace path]"
 ---
 
-Use the nextrole-onboard skill. Arguments: $ARGUMENTS
+Use the coldread-onboard skill. Arguments: $ARGUMENTS

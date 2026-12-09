@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Scan a resume or message draft for NextRole style-rule violations.
+"""Scan a resume or message draft for ColdRead style-rule violations.
 
 Usage:
   python3 style_scan.py <file.md|file.txt|file.pdf|file.docx> [--rules style_rules.md] [--max-line-chars 210]

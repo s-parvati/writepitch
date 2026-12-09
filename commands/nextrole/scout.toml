@@ -1,4 +1,0 @@
-description = "Find new roles verified on company careers pages"
-prompt = """
-Use the nextrole-scout skill from the NextRole extension. Arguments: {{args}}
-"""

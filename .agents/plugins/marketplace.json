@@ -1,11 +1,11 @@
 {
-  "name": "nextrole",
+  "name": "coldread",
   "interface": {
-    "displayName": "NextRole"
+    "displayName": "ColdRead"
   },
   "plugins": [
     {
-      "name": "nextrole",
+      "name": "coldread",
       "source": {
         "source": "local",
         "path": "./"

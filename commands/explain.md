@@ -1,6 +1,6 @@
 ---
-description: Explain how NextRole works and suggest the next step
+description: Explain how ColdRead works and suggest the next step
 argument-hint: "[short | full]"
 ---
 
-Use the nextrole-explain skill. Arguments: $ARGUMENTS
+Use the coldread-explain skill. Arguments: $ARGUMENTS

@@ -1,4 +1,4 @@
-# NextRole settings
+# ColdRead settings
 
 Edit the values after the colons. Claude reads this file before reviews and closing roles.
 

@@ -3,7 +3,7 @@
     <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#59636e"/></marker>
   </defs>
   <rect x="0" y="0" width="1200" height="640" rx="16" fill="#ffffff" stroke="#d0d7de"/>
-  <text x="40" y="52" font-size="26" font-weight="700" fill="#1f2328">How NextRole works</text>
+  <text x="40" y="52" font-size="26" font-weight="700" fill="#1f2328">How ColdRead works</text>
   <text x="40" y="80" font-size="16" fill="#59636e">Every claim on a resume traces back to a fact you confirmed. Writing and judging are kept apart.</text>
 
   <!-- truth layer -->

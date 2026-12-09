@@ -1,0 +1,4 @@
+description = "Explain how ColdRead works and suggest the next step"
+prompt = """
+Use the coldread-explain skill from the ColdRead extension. Arguments: {{args}}
+"""
