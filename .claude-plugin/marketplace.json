@@ -1,10 +1,10 @@
 {
-  "name": "coldread",
-  "description": "ColdRead: a facts-first job hunt plugin for Claude Code.",
-  "owner": { "name": "ColdRead contributors" },
+  "name": "writepitch",
+  "description": "WritePitch: a facts-first job hunt plugin for Claude Code.",
+  "owner": { "name": "WritePitch contributors" },
   "plugins": [
     {
-      "name": "coldread",
+      "name": "writepitch",
       "source": "./",
       "description": "Facts-first resumes, a blind weighted review panel, verified job scouting and application tracking.",
       "category": "productivity",

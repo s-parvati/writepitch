@@ -1,4 +1,0 @@
-description = "Show follow-ups due and update application status"
-prompt = """
-Use the coldread-track skill from the ColdRead extension. Arguments: {{args}}
-"""

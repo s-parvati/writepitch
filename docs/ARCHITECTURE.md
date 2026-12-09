@@ -1,6 +1,6 @@
 # Architecture
 
-ColdRead separates what is true about you from how it is said, and separates writing from judging.
+WritePitch separates what is true about you from how it is said, and separates writing from judging.
 
 ## Layers
 
@@ -15,11 +15,11 @@ ColdRead separates what is true about you from how it is said, and separates wri
 ## Per-job pipeline
 
 1. **Capture** the full JD verbatim. Summaries never stand in for it, and reviewers get it unedited.
-2. **Panel.** Place the role on a ladder (engineering IC, engineering management, product, data, design, or a generic fallback), derive the recruiter, hiring manager, panel interviewer and skip-level personas, adjust for the JD's "reports to" line, company stage and industry, and show the user. See `skills/coldread/references/personas.md`.
+2. **Panel.** Place the role on a ladder (engineering IC, engineering management, product, data, design, or a generic fallback), derive the recruiter, hiring manager, panel interviewer and skip-level personas, adjust for the JD's "reports to" line, company stage and industry, and show the user. See `skills/writepitch/references/personas.md`.
 3. **Outline** with requirements, facts, gaps, cuts, positioning and an honest fit score. The user approves.
 4. **Write** from the master resume, as a new version. **Self-verify**: fact trace, wording rules, parse, keywords, style scan.
 5. **Review** with blind subagents in parallel. Only the fact auditor sees the facts, and it does not see the JD.
-6. **Reconcile** into one tagged table, compute the weighted readiness score, check the gates, compare with the last round, and iterate until a stop rule fires. See `skills/coldread/references/rubrics.md`.
+6. **Reconcile** into one tagged table, compute the weighted readiness score, check the gates, compare with the last round, and iterate until a stop rule fires. See `skills/writepitch/references/rubrics.md`.
 7. **Deliver** Markdown, plus DOCX or PDF if asked; log the version; update the tracker.
 
 ## Why blind reviewers
@@ -43,13 +43,13 @@ plugin.json              Codex: plugin manifest
 .agents/plugins/         Codex: marketplace.json
 gemini-extension.json    Gemini CLI: extension manifest
 GEMINI.md                Gemini CLI: always-loaded context
-skills/                  coldread (core rules + references) and coldread-onboard, -facts, -jd, -outline, -build, -review, -scout, -track, -explain
+skills/                  writepitch (core rules + references) and writepitch-onboard, -facts, -jd, -outline, -build, -review, -scout, -track, -explain
 agents/                  reviewer subagents (Claude Code and Gemini CLI load these directly; Codex gets them via the review skill or scripts/install_codex_agents.py)
-commands/                Claude Code slash commands (*.md); commands/coldread/*.toml for Gemini CLI
+commands/                Claude Code slash commands (*.md); commands/writepitch/*.toml for Gemini CLI
 templates/               workspace files copied on onboarding; _job/ holds per-job templates
 scripts/                 style_scan.py, render_resume.py, install_codex_agents.py
 examples/                a fictional workspace
 docs/                    this file, PRIVACY.md, CUSTOMIZING.md, images/
 ```
 
-Skills refer to bundled files as `COLDREAD_ROOT/...`, defined at the top of each skill as the folder two levels above it, so the same text works in every tool.
+Skills refer to bundled files as `WRITEPITCH_ROOT/...`, defined at the top of each skill as the folder two levels above it, so the same text works in every tool.

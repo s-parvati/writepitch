@@ -1,0 +1,4 @@
+description = "Run the blind weighted review panel and fact audit, then iterate"
+prompt = """
+Use the writepitch-review skill from the WritePitch extension. Arguments: {{args}}
+"""

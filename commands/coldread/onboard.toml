@@ -1,4 +1,0 @@
-description = "Set up ColdRead: workspace, target profile, resume intake and fact base"
-prompt = """
-Use the coldread-onboard skill from the ColdRead extension. Arguments: {{args}}
-"""

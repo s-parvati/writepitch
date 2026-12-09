@@ -1,6 +1,6 @@
 # Fictional example workspace
 
-Everything here is invented: the person, the employers, the numbers and the job. It shows what a ColdRead workspace looks like part-way through a search, so you can see the files before using your own.
+Everything here is invented: the person, the employers, the numbers and the job. It shows what a WritePitch workspace looks like part-way through a search, so you can see the files before using your own.
 
 Persona: Jordan Lee, a senior backend engineer (8 years) aiming for Staff engineer roles at payments companies.
 

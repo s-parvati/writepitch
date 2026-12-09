@@ -1,0 +1,4 @@
+description = "Explain how WritePitch works and suggest the next step"
+prompt = """
+Use the writepitch-explain skill from the WritePitch extension. Arguments: {{args}}
+"""

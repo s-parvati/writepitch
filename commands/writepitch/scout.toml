@@ -1,0 +1,4 @@
+description = "Find new roles verified on company careers pages"
+prompt = """
+Use the writepitch-scout skill from the WritePitch extension. Arguments: {{args}}
+"""

@@ -1,4 +1,0 @@
-description = "Find new roles verified on company careers pages"
-prompt = """
-Use the coldread-scout skill from the ColdRead extension. Arguments: {{args}}
-"""

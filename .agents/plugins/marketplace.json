@@ -1,11 +1,11 @@
 {
-  "name": "coldread",
+  "name": "writepitch",
   "interface": {
-    "displayName": "ColdRead"
+    "displayName": "WritePitch"
   },
   "plugins": [
     {
-      "name": "coldread",
+      "name": "writepitch",
       "source": {
         "source": "local",
         "path": "./"

@@ -1,0 +1,4 @@
+description = "Add, fix and challenge your career facts and stories"
+prompt = """
+Use the writepitch-facts skill from the WritePitch extension. Arguments: {{args}}
+"""

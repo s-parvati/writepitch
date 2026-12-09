@@ -1,0 +1,4 @@
+description = "Write the tailored resume as a new version and self-check it"
+prompt = """
+Use the writepitch-build skill from the WritePitch extension. Arguments: {{args}}
+"""

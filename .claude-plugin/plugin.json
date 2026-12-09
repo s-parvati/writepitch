@@ -1,10 +1,10 @@
 {
-  "name": "coldread",
-  "displayName": "ColdRead",
-  "version": "0.3.0",
+  "name": "writepitch",
+  "displayName": "WritePitch",
+  "version": "0.4.0",
   "description": "A facts-first job hunt: build a verified fact base, tailor a resume per job through an approved outline, run a blind panel of weighted reviewers (ATS, recruiter, hiring manager and more) plus a fact audit, scout verified roles and track every application.",
   "author": {
-    "name": "ColdRead contributors"
+    "name": "WritePitch contributors"
   },
   "license": "MIT",
   "keywords": [
@@ -16,6 +16,6 @@
     "job-hunt",
     "recruiting"
   ],
-  "homepage": "https://github.com/s-parvati/coldread",
-  "repository": "https://github.com/s-parvati/coldread"
+  "homepage": "https://github.com/s-parvati/writepitch",
+  "repository": "https://github.com/s-parvati/writepitch"
 }
