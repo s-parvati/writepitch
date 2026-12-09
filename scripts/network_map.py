@@ -3,7 +3,7 @@
 
 Usage:
   python3 network_map.py <workspace> [--connections network/connections.csv]
-                         [--targets scout/target_companies.md] [--facts facts/experience_facts.md]
+                         [--targets scout/target_companies.md ...] [--facts facts/experience_facts.md]
                          [--aliases network/company_aliases.md] [--function engineering]
                          [--out network/map.md] [--json]
 
@@ -83,27 +83,44 @@ def read_connections(path):
 
 
 def read_first_table_column(path, column="company"):
+    """Company names from the first markdown table with a Company column. If the file has no such
+    table, fall back to plain lines of the form "Company | note | ..." (a first cell holding
+    "A, B, C" counts as three companies)."""
     if not os.path.exists(path):
         return []
-    out, header = [], None
     with open(path, encoding="utf-8") as f:
-        for line in f:
-            line = line.strip()
-            if not line.startswith("|"):
-                if header is not None and out:
-                    break
-                continue
-            cells = [c.strip() for c in line.strip("|").split("|")]
-            if header is None:
-                header = [c.lower() for c in cells]
-                continue
-            if set(line.replace("|", "").strip()) <= set("-: "):
-                continue
-            if column in header:
-                v = cells[header.index(column)] if header.index(column) < len(cells) else ""
-                if v and not v.lower().startswith(("example", "<")):
-                    out.append(v)
-    return out
+        lines = [l.rstrip("\n") for l in f]
+    out, header = [], None
+    for line in lines:
+        t = line.strip()
+        if not t.startswith("|"):
+            if header is not None and out:
+                break
+            continue
+        cells = [c.strip() for c in t.strip("|").split("|")]
+        if header is None:
+            header = [c.lower() for c in cells]
+            if column not in header:
+                header = None
+            continue
+        if set(t.replace("|", "").strip()) <= set("-: "):
+            continue
+        i = header.index(column)
+        v = cells[i] if i < len(cells) else ""
+        if v and not v.lower().startswith(("example", "<")):
+            out.append(v)
+    if out:
+        return out
+    for line in lines:
+        t = line.strip().lstrip("-* ")
+        if "|" not in t or t.startswith(("#", "|")) or t.lower().startswith("format"):
+            continue
+        first = t.split("|", 1)[0].strip()
+        for name in first.split(","):
+            name = re.sub(r"\s*\(.*?\)\s*", " ", name).strip()
+            if name and len(name) < 60:
+                out.append(name)
+    return list(dict.fromkeys(out))
 
 
 def read_past_employers(path):
@@ -112,7 +129,7 @@ def read_past_employers(path):
     out = []
     with open(path, encoding="utf-8") as f:
         for line in f:
-            m = re.match(r"^##\s+(.+?),\s+.+\(", line)
+            m = re.match(r"^##\s+(?:\d+\.\s*)?(.+?),\s+.+\(", line)
             if m and m.group(1).lower() not in ("contact", "education"):
                 out.append(m.group(1).strip())
     return list(dict.fromkeys(out))
@@ -213,8 +230,13 @@ def build(args):
     ws = args.workspace
     p = lambda rel: rel if os.path.isabs(rel) else os.path.join(ws, rel)
     conns = read_connections(p(args.connections))
-    targets = read_first_table_column(p(args.targets))
+    targets = []
+    for t in args.targets or ["scout/target_companies.md"]:
+        targets += read_first_table_column(p(t))
+    targets = list(dict.fromkeys(targets))
     past = read_past_employers(p(args.facts))
+    if args.past:
+        past += [x.strip() for x in args.past.split(";") if x.strip()]
     aliases, blocked = read_aliases(p(args.aliases))
 
     targets_norm = {norm(t): t for t in targets if norm(t)}
@@ -314,9 +336,10 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("workspace")
     ap.add_argument("--connections", default="network/connections.csv")
-    ap.add_argument("--targets", default="scout/target_companies.md")
+    ap.add_argument("--targets", action="append", help="target company file; repeat for several (default scout/target_companies.md)")
     ap.add_argument("--facts", default="facts/experience_facts.md")
     ap.add_argument("--aliases", default="network/company_aliases.md")
+    ap.add_argument("--past", default="", help="extra past employers, separated by semicolons")
     ap.add_argument("--function", default="engineering", choices=sorted(FUNCTION_WORDS))
     ap.add_argument("--out", default="network/map.md")
     ap.add_argument("--json", action="store_true", help="print the map as JSON instead of writing markdown")

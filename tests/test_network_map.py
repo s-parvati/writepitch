@@ -31,6 +31,15 @@ class NetworkMapTest(unittest.TestCase):
         self.assertEqual(nm.match("Acme Pay Europe", t, {}, {"acme pay europe"}), (None, None))
         self.assertEqual(nm.match("APX Payments", t, {"apx payments": "Acme Pay"}), ("Acme Pay", "alias"))
 
+    def test_plain_line_targets(self):
+        tmp = tempfile.mkdtemp()
+        try:
+            f = os.path.join(tmp, "t.md")
+            open(f, "w").write("# T\nFormat: company | note\n## Seeded\nAcme Pay | fintech | x\nFoo, Bar Labs | health | y\n")
+            self.assertEqual(nm.read_first_table_column(f), ["Acme Pay", "Foo", "Bar Labs"])
+        finally:
+            shutil.rmtree(tmp)
+
     def test_example_workspace(self):
         tmp = tempfile.mkdtemp()
         try:
